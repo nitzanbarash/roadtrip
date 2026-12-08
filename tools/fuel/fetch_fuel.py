@@ -65,28 +65,32 @@ def from_aaa():
 
 # ---------- EIA (weekly, regions + 9 states) ----------
 def eia_page(code):
-    """{area name: (latest, previous week)} and the latest week's date."""
-    html = get(EIA % code)
-    rows, asof = {}, None
-    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
-        cells = [text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S | re.I)]
-        dates = [d for c in cells for d in re.findall(r"\b\d{1,2}/\d{1,2}/\d{2,4}\b", c)]
-        if len(dates) >= 3:
-            asof = dates[-1]  # header row of the weekly columns
-            continue
-        nums = [float(c) for c in cells[1:] if re.fullmatch(r"\d+\.\d+", c)]
-        if len(cells) >= 3 and len(nums) >= 2 and re.search(r"[A-Za-z]", cells[0]):
-            rows[cells[0]] = (nums[-1], nums[-2])
+    """{area name: (latest, previous week)} and the latest week's date.
+    The page's HTML is loose, so read its text: "<area> 4.153 ... 3.464 1990-2026"."""
+    t = text(get(EIA % code))
+    head = t.split("View History")[0]
+    dates = re.findall(r"\b\d{1,2}/\d{1,2}/\d{2,4}\b", head)
+    body = t[len(head) + len("View History"):]
+    rows = {}
+    for chunk in re.split(r"\s\d{4}-\d{4}\b", body):
+        toks = chunk.split()
+        vals = []
+        while toks and re.fullmatch(r"\d+\.\d+|NA|W|--", toks[-1]):
+            vals.insert(0, toks.pop())
+        nums = [float(v) for v in vals if re.fullmatch(r"\d+\.\d+", v)]
+        name = " ".join(toks)
+        if len(nums) >= 2 and re.search(r"[A-Za-z]", name) and len(name) < 60:
+            rows[name] = (nums[-1], nums[-2])
     if len(rows) < 8:
-        raise ValueError("%s parse failed: %d rows, %d bytes. Text: %s"
-                         % (code, len(rows), len(html), text(html)[:1500]))
-    return rows, asof
+        raise ValueError("%s parse failed: %d rows. Text: %s" % (code, len(rows), t[:1500]))
+    return rows, (dates[-1] if dates else None)
 
 
 def pick(rows, keys):
+    """Exact area name, or "~part" to match part of a region's name."""
     for k in keys:
         for name, v in rows.items():
-            if name.lower() == k.lower() or (k.startswith("(") and k.lower() in name.lower()):
+            if (k[1:].lower() in name.lower()) if k.startswith("~") else name.lower() == k.lower():
                 return v
     return None
 
@@ -99,7 +103,8 @@ def from_eia():
     states = {}
     for st, name in NAMES.items():
         reg = REGION[st]
-        keys = [name] + (["(PADD 5) Except California", "(PADD 5)"] if reg == "5X" else ["(PADD %s)" % reg])
+        keys = [name] + (["~less California", "~Except California", "~(PADD 5)"] if reg == "5X"
+                         else ["~(PADD %s)" % reg, "~(PADD%s)" % reg])
         cur, prev = {}, {}
         for g in GRADES:
             v = pick(pages[g], keys) or pick(pages[g], ["U.S."])
