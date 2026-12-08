@@ -1,17 +1,37 @@
 #!/usr/bin/env python3
-"""Daily state fuel averages (AAA) -> docs/fuel.json for the app's fuel tab.
+"""Fuel prices -> docs/fuel.json for the app's fuel tab.
 
-Keeps yesterday's numbers as `prev` so the app can show the change.
+1. AAA daily state averages (blocks GitHub's servers since Dec 2026, so usually skipped).
+2. Fallback: EIA weekly retail prices (U.S. government open data). EIA gives 9 states
+   directly; every other state gets its region's price (PADD).
+If both fail, the old file stays and the job ends with a warning, not a failure.
 Run by .github/workflows/fuel.yml once a day.
 """
 import json, os, re, sys, urllib.request
 from datetime import datetime, timezone
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "docs/fuel.json"
-URL = "https://gasprices.aaa.com/state-gas-price-averages/"
+AAA = "https://gasprices.aaa.com/state-gas-price-averages/"
+EIA = "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_%s_pte_dpgal_w.htm"
+EIA_GRADES = {"regular": "epmr", "mid": "epmm", "premium": "epmp", "diesel": "epd2d"}
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/129.0 Safari/537.36")
 GRADES = ("regular", "mid", "premium", "diesel")
+
+NAMES = dict(AL="Alabama", AK="Alaska", AZ="Arizona", AR="Arkansas", CA="California", CO="Colorado",
+             CT="Connecticut", DE="Delaware", DC="District of Columbia", FL="Florida", GA="Georgia",
+             HI="Hawaii", ID="Idaho", IL="Illinois", IN="Indiana", IA="Iowa", KS="Kansas", KY="Kentucky",
+             LA="Louisiana", ME="Maine", MD="Maryland", MA="Massachusetts", MI="Michigan", MN="Minnesota",
+             MS="Mississippi", MO="Missouri", MT="Montana", NE="Nebraska", NV="Nevada", NH="New Hampshire",
+             NJ="New Jersey", NM="New Mexico", NY="New York", NC="North Carolina", ND="North Dakota",
+             OH="Ohio", OK="Oklahoma", OR="Oregon", PA="Pennsylvania", RI="Rhode Island",
+             SC="South Carolina", SD="South Dakota", TN="Tennessee", TX="Texas", UT="Utah", VT="Vermont",
+             VA="Virginia", WA="Washington", WV="West Virginia", WI="Wisconsin", WY="Wyoming")
+# EIA region (PADD) of each state; 5X = West Coast except California
+PADD = {"1A": "CT ME MA NH RI VT", "1B": "DE DC MD NJ NY PA", "1C": "FL GA NC SC VA WV",
+        "2": "IL IN IA KS KY MI MN MO NE ND SD OH OK TN WI", "3": "AL AR LA MS NM TX",
+        "4": "CO ID MT UT WY", "5X": "AK AZ HI NV OR WA", "5": "CA"}
+REGION = {st: p for p, sts in PADD.items() for st in sts.split()}
 
 
 def get(url):
@@ -21,7 +41,13 @@ def get(url):
         return r.read().decode("utf-8", "replace")
 
 
-def parse(html):
+def text(cell):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>|&nbsp;", " ", cell)).strip()
+
+
+# ---------- AAA (daily, every state) ----------
+def from_aaa():
+    html = get(AAA)
     states = {}
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
         m = re.search(r"state=([A-Z]{2})[^>]*>\s*([^<]+?)\s*<", row)
@@ -31,37 +57,91 @@ def parse(html):
         if len(nums) < 4:
             continue
         states[m.group(1)] = dict(name=m.group(2).strip(), **dict(zip(GRADES, nums)))
-    return states
+    if len(states) < 40:
+        raise ValueError("parse failed: %d states, %d bytes" % (len(states), len(html)))
+    m = re.search(r"Price as of\s*([0-9/]+)", html)
+    return states, (m.group(1) if m else None), "AAA", AAA
+
+
+# ---------- EIA (weekly, regions + 9 states) ----------
+def eia_page(code):
+    """{area name: (latest, previous week)} and the latest week's date."""
+    html = get(EIA % code)
+    rows, asof = {}, None
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
+        cells = [text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S | re.I)]
+        dates = [d for c in cells for d in re.findall(r"\b\d{1,2}/\d{1,2}/\d{2,4}\b", c)]
+        if len(dates) >= 3:
+            asof = dates[-1]  # header row of the weekly columns
+            continue
+        nums = [float(c) for c in cells[1:] if re.fullmatch(r"\d+\.\d+", c)]
+        if len(cells) >= 3 and len(nums) >= 2 and re.search(r"[A-Za-z]", cells[0]):
+            rows[cells[0]] = (nums[-1], nums[-2])
+    if len(rows) < 8:
+        raise ValueError("%s parse failed: %d rows, %d bytes. Text: %s"
+                         % (code, len(rows), len(html), text(html)[:1500]))
+    return rows, asof
+
+
+def pick(rows, keys):
+    for k in keys:
+        for name, v in rows.items():
+            if name.lower() == k.lower() or (k.startswith("(") and k.lower() in name.lower()):
+                return v
+    return None
+
+
+def from_eia():
+    pages, asof = {}, None
+    for g, code in EIA_GRADES.items():
+        pages[g], d = eia_page(code)
+        asof = asof or d
+    states = {}
+    for st, name in NAMES.items():
+        reg = REGION[st]
+        keys = [name] + (["(PADD 5) Except California", "(PADD 5)"] if reg == "5X" else ["(PADD %s)" % reg])
+        cur, prev = {}, {}
+        for g in GRADES:
+            v = pick(pages[g], keys) or pick(pages[g], ["U.S."])
+            if v:
+                cur[g], prev[g] = v
+        if len(cur) == 4:
+            states[st] = dict(name=name, prev=prev, **cur)
+    if len(states) < 40:
+        raise ValueError("mapping failed: %d states. Regular rows: %s" % (len(states), list(pages["regular"])))
+    return states, asof, "EIA (weekly, by region)", EIA % "epmr"
 
 
 def main():
-    html = get(URL)
-    states = parse(html)
-    if len(states) < 40:
-        print("parse failed: %d states, %d bytes" % (len(states), len(html)))
-        print(html[:1500])
-        sys.exit(1)
-    m = re.search(r"Price as of\s*([0-9/]+)", html)
     old = {}
     if os.path.exists(OUT):
         try:
             old = json.load(open(OUT))
         except Exception:
             old = {}
-    olds = old.get("states", {})
-    for k, v in states.items():
-        o = olds.get(k)
-        if not o:
-            continue
+    states = None
+    for src in (from_aaa, from_eia):
+        try:
+            states, asof, source, url = src()
+            break
+        except Exception as e:
+            print("%s: %s" % (src.__name__, e))
+    if not states:
+        print("::warning::No fuel source worked today; keeping the previous prices (%s)." % old.get("asof"))
+        return
+    if source == "AAA":
         # carry the previous day's prices; on a same-day re-run keep the older `prev`
-        same = old.get("asof") == (m.group(1) if m else None)
-        v["prev"] = o.get("prev") if same and o.get("prev") else {g: o.get(g) for g in GRADES}
+        olds, same = old.get("states", {}), old.get("asof") == asof
+        for k, v in states.items():
+            o = olds.get(k)
+            if o:
+                v["prev"] = o.get("prev") if same and o.get("prev") else {g: o.get(g) for g in GRADES}
     nat = {g: round(sum(s[g] for s in states.values()) / len(states), 3) for g in GRADES}
-    out = {"source": "AAA", "url": URL, "asof": m.group(1) if m else None,
+    out = {"source": source, "url": url, "asof": asof,
            "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "avg_states": nat, "states": states}
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
-    print("ok: %d states, as of %s, AZ regular %.3f" % (len(states), out["asof"], states.get("AZ", {}).get("regular", 0)))
+    print("ok: %s, %d states, as of %s, AZ regular %.3f" % (source, len(states), asof, states["AZ"]["regular"]))
 
 
 if __name__ == "__main__":
