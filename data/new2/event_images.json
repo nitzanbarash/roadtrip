@@ -1,18 +1,48 @@
 {
+ "68-ventures-bowl-2026-12-26": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/South_Alabama_Hancock_Whitney_Stadium.jpg/960px-South_Alabama_Hancock_Whitney_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Hancock Whitney Stadium"
+ },
  "9-30-club-2026-12-03": {
   "from": "own",
   "img": "https://upload.wikimedia.org/wikipedia/commons/4/42/Nightclub_930_Closed_on_a_June_summer_night.jpg",
   "title": ""
+ },
+ "abq-ride-luminaria-tour-old-town-luminarias-2026-12-24": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Albuquerque%2C_New_Mexico_skyline.jpg/960px-Albuquerque%2C_New_Mexico_skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Albuquerque, New Mexico"
+ },
+ "adair-s-saloon-2027-01-12": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Dallas_Texas_skyline_from_Reunion_Tower_September_2025_%28cropped%29.png/960px-Dallas_Texas_skyline_from_Reunion_Tower_September_2025_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Dallas"
+ },
+ "adaman-club-new-year-s-eve-fireworks-on-pikes-peak-2026-12-3": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Colorado_Springs%2C_Colorado_%28cropped%29.jpg/960px-Colorado_Springs%2C_Colorado_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Colorado Springs, Colorado"
+ },
+ "adobe-bar-at-the-historic-taos-inn-2027-01-08": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Taos_Inn_historic_area.jpg/960px-Taos_Inn_historic_area.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Taos Inn"
  },
  "alachua-county-farmers-market-441-market-2026-12-19": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Gainesville%2C_FL_Downtown.jpg/960px-Gainesville%2C_FL_Downtown.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Gainesville, Florida"
  },
+ "allstate-sugar-bowl-cfp-semifinal-2027-01-15": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/DHS_Agencies_Support_Super_Bowl_LIX_Security_February_2025_-_108.jpg/960px-DHS_Agencies_Support_Super_Bowl_LIX_Security_February_2025_-_108.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Caesars Superdome"
+ },
  "america-s-party-new-year-s-eve-on-the-las-vegas-strip-2026-1": {
   "from": "venue",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ballyshotelcasino-lv_cropped.jpg/960px-Ballyshotelcasino-lv_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "Horseshoe Las Vegas"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/d/da/LasVegas-MGMgrand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "title": "MGM Grand Las Vegas"
  },
  "an-old-time-christmas-at-silver-dollar-city-2026-11-07": {
   "from": "city",
@@ -59,14 +89,19 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Riley_%28Kansas%29_County_Courthouse_1.jpg/960px-Riley_%28Kansas%29_County_Courthouse_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Manhattan, Kansas"
  },
+ "austin-trail-of-lights-2026-12-10": {
+  "from": "event",
+  "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Trail-of-lights.JPG/960px-Trail-of-lights.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Austin Trail of Lights"
+ },
  "bald-eagle-watching-season-alton-great-river-road-2027-01-01": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Altonbridge.jpg/960px-Altonbridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Alton%2C_Illinois.jpg/960px-Alton%2C_Illinois.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Alton, Illinois"
  },
  "ball-chain-little-havana-2026-12-13": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Miami%2C_Florida%2C_Skyline_4.jpg/960px-Miami%2C_Florida%2C_Skyline_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg/960px-Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Miami"
  },
  "bank-of-america-winter-village-at-bryant-park-2026-12-01": {
@@ -98,6 +133,16 @@
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Breckenridge_Main_Street.jpg/960px-Breckenridge_Main_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Breckenridge, Colorado"
+ },
+ "big-texan-steak-ranch-72-oz-challenge-2027-01-17": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_Big_Texan_Steak_Ranch_in_Amarillo_in_the_Texas_Panhandle_is_more_than_a_restaurant._It%27s_a_tourist_attraction._Billboards_throughout_West_Texas_tout_its_%22free%22_72-ounce_steaks._But_there%27s_a_catch_LCCN2014633456.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Big Texan Steak Ranch"
+ },
+ "billy-bob-s-texas-live-bull-riding-2027-01-16": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Fort_Worth_Stockyards_June_2016_52_%28Billy_Bob%27s_Texas%29.jpg/960px-Fort_Worth_Stockyards_June_2016_52_%28Billy_Bob%27s_Texas%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Billy Bob's Texas"
  },
  "biscuits-and-blues-2027-01-30": {
   "from": "city",
@@ -149,6 +194,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Virginia_City%2C_Nevada.jpg/960px-Virginia_City%2C_Nevada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Virginia City, Nevada"
  },
+ "caroling-in-jackson-square-2026-12-20": {
+  "from": "event",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Jackson_Square%2C_New_Orleans%3B_September_2019.jpg/960px-Jackson_Square%2C_New_Orleans%3B_September_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Jackson Square (New Orleans)"
+ },
  "cat-s-cradle-2026-12-06": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Brave_Combo_at_the_Cat%27s_Cradle_%284961829141%29.jpg/960px-Brave_Combo_at_the_Cat%27s_Cradle_%284961829141%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -158,6 +208,11 @@
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fell%27s_Point_Aerial_2022.jpg/960px-Fell%27s_Point_Aerial_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Baltimore"
+ },
+ "celebration-in-the-oaks-2026-11-27": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Park_Bayou_Bridge.JPG/960px-City_Park_Bayou_Bridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "City Park (New Orleans)"
  },
  "cervantes-masterpiece-ballroom-2027-01-08": {
   "from": "event",
@@ -219,9 +274,14 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Alumni_Memorial_Building_Lehigh_University.jpg/960px-Alumni_Memorial_Building_Lehigh_University.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Bethlehem, Pennsylvania"
  },
+ "christmas-at-the-silos-2026-11-29": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Downtown_Waco%2C_Texas_%2847622943371%29.jpg/960px-Downtown_Waco%2C_Texas_%2847622943371%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Waco, Texas"
+ },
  "christmas-in-the-park-noble-park-2026-12-29": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Broadway_-_Paducah%2C_Kentucky.jpg/960px-Broadway_-_Paducah%2C_Kentucky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Paducah%2C_Kentucky_view_along_Broadway.jpg/960px-Paducah%2C_Kentucky_view_along_Broadway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Paducah, Kentucky"
  },
  "christmas-town-at-busch-gardens-williamsburg-2026-11-13": {
@@ -250,14 +310,19 @@
   "title": "Yermo, California"
  },
  "club-space-miami-2026-12-11": {
-  "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Miami%2C_Florida%2C_Skyline_4.jpg/960px-Miami%2C_Florida%2C_Skyline_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "Miami"
+  "from": "own",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Club_Space_in_Downtown_Miami.jpg",
+  "title": ""
  },
  "cobb-s-comedy-club-2027-01-30": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Cobb%27s_Comedy_Club_entrance%2C_2017-02-10.jpg/960px-Cobb%27s_Comedy_Club_entrance%2C_2017-02-10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Cobb's Comedy Club"
+ },
+ "colorado-college-tigers-vs-st-cloud-state-hockey-2027-01-23": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ed_Robson_Arena%2C_Colorado_College.jpg/960px-Ed_Robson_Arena%2C_Colorado_College.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Ed Robson Arena"
  },
  "comedy-cellar-2026-12-01": {
   "from": "own",
@@ -265,9 +330,9 @@
   "title": ""
  },
  "comedy-cellar-las-vegas-2027-02-07": {
-  "from": "venue",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Las_Vegas%2C_Mandalay_Bay_%2810637310146%29.jpg/960px-Las_Vegas%2C_Mandalay_Bay_%2810637310146%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "2017 Las Vegas shooting"
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Center_Strip_Before_Sunrise.jpg/960px-Center_Strip_Before_Sunrise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Las Vegas"
  },
  "comedy-works-downtown-2027-01-08": {
   "from": "venue",
@@ -289,6 +354,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Scottsdale%2C_Arizona_%28cropped%29.jpg/960px-Scottsdale%2C_Arizona_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Scottsdale, Arizona"
  },
+ "countdown-at-cascades-new-year-s-eve-2026-12-31": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cascades_Park_2015.jpg/960px-Cascades_Park_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Cascades Park (Tallahassee)"
+ },
  "countdown-over-atl-new-year-s-eve-drone-fireworks-show-2026-": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A2ATL20250614-0721_%28cropped%29.jpg/960px-A2ATL20250614-0721_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -303,6 +373,11 @@
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Downtown_Phoenix_Aerial_Looking_Northeast.jpg/960px-Downtown_Phoenix_Aerial_Looking_Northeast.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Phoenix, Arizona"
+ },
+ "crescent-city-farmers-market-saturday-2027-01-02": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
  },
  "cricket-celebration-bowl-2026-12-12": {
   "from": "venue",
@@ -319,10 +394,25 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Spectrumstadiumfromair2020.jpg/960px-Spectrumstadiumfromair2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Acrisure Bounce House"
  },
+ "d-b-a-new-orleans-2027-01-03": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
+ },
  "dad-s-garage-theatre-2026-12-23": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A2ATL20250614-0721_%28cropped%29.jpg/960px-A2ATL20250614-0721_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Atlanta"
+ },
+ "dallas-mavericks-vs-miami-heat-2026-12-29": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/American_Airlines_Center_August_2015.jpg/960px-American_Airlines_Center_August_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "American Airlines Center"
+ },
+ "dallas-stars-vs-detroit-red-wings-2027-01-04": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/American_Airlines_Center_August_2015.jpg/960px-American_Airlines_Center_August_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "American Airlines Center"
  },
  "dancing-lights-of-christmas-2026-11-13": {
   "from": "city",
@@ -484,6 +574,16 @@
   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Fayetteville_Street_in_Raleigh,_NC_at_Night.jpg",
   "title": ""
  },
+ "flora-bama-lounge-live-music-2026-12-28": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/FEMA_-_13989_-_Photograph_by_Andrea_Booher_taken_on_07-13-2005_in_Florida.jpg/960px-FEMA_-_13989_-_Photograph_by_Andrea_Booher_taken_on_07-13-2005_in_Florida.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Perdido Key, Florida"
+ },
+ "flora-bama-polar-bear-dip-2027-01-01": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/FEMA_-_13989_-_Photograph_by_Andrea_Booher_taken_on_07-13-2005_in_Florida.jpg/960px-FEMA_-_13989_-_Photograph_by_Andrea_Booher_taken_on_07-13-2005_in_Florida.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Perdido Key, Florida"
+ },
  "florida-state-fair-2027-02-04": {
   "from": "event",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Fairgrounds_Main_Arch.jpg/960px-Fairgrounds_Main_Arch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -493,6 +593,16 @@
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Savannah.tif/lossy-page1-960px-Savannah.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Savannah, Georgia"
+ },
+ "fort-worth-herd-cattle-drive-2027-01-15": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Fort_Worth_Stock_Yards_Entrance_Wiki_%281_of_1%29.jpg/960px-Fort_Worth_Stock_Yards_Entrance_Wiki_%281_of_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Fort Worth, Texas"
+ },
+ "fort-worth-stock-show-rodeo-2027-01-15": {
+  "from": "event",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/1908FortWorthShow.jpg/960px-1908FortWorthShow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Fort Worth Stock Show & Rodeo"
  },
  "fox-theatre-boulder-2027-01-08": {
   "from": "event",
@@ -509,6 +619,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/LasVegas-FremontStreet.jpg/960px-LasVegas-FremontStreet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Fremont Street Experience"
  },
+ "frenchmen-art-market-2027-01-08": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
+ },
  "frog-peach-pub-2027-02-03": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mission_San_Luis_Obispo_%28cropped%29.jpg/960px-Mission_San_Luis_Obispo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -520,9 +635,9 @@
   "title": "Salt Lake City"
  },
  "garden-glow-at-missouri-botanical-garden-2026-12-29": {
-  "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Gateway_Arch_-_St._Louis_-_Missouri_%2817275578342%29.jpg/960px-Gateway_Arch_-_St._Louis_-_Missouri_%2817275578342%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "St. Louis"
+  "from": "event",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Gfp-st-louis-botanical-gardens-japanese-gardens-overlook.jpg/960px-Gfp-st-louis-botanical-gardens-japanese-gardens-overlook.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Missouri Botanical Garden"
  },
  "garden-lights-holiday-nights-2026-12-20": {
   "from": "venue",
@@ -564,6 +679,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Raleigh_Skyline.jpg/960px-Raleigh_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Raleigh, North Carolina"
  },
+ "goodyear-cotton-bowl-classic-cfp-quarterfinal-2027-01-01": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Arlington_June_2020_4_%28AT%26T_Stadium%29.jpg/960px-Arlington_June_2020_4_%28AT%26T_Stadium%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "AT&T Stadium"
+ },
  "grand-central-holiday-fair-2026-11-09": {
   "from": "event",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Image-Grand_central_Station_Outside_Night_2.jpg/960px-Image-Grand_central_Station_Outside_Night_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -585,9 +705,14 @@
   "title": "Fairplex"
  },
  "grant-s-lounge-2026-12-18": {
+  "from": "own",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/DowntownMaconGa.jpg",
+  "title": ""
+ },
+ "great-fruitcake-toss-2027-01-30": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Macon_Georgia_Aerial_%2852700955029%29.jpg/960px-Macon_Georgia_Aerial_%2852700955029%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "Macon, Georgia"
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Manitou_Springs_City_Hall.JPG/960px-Manitou_Springs_City_Hall.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Manitou Springs, Colorado"
  },
  "green-lady-lounge-2027-01-01": {
   "from": "city",
@@ -598,6 +723,11 @@
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Southernmost_point_buoy%2C_NE_view.jpg/960px-Southernmost_point_buoy%2C_NE_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Key West"
+ },
+ "gulf-coast-carnival-association-mardi-gras-day-parade-2027-0": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/BiloxiLightHouseandVisitorsCenter.jpg/960px-BiloxiLightHouseandVisitorsCenter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Biloxi, Mississippi"
  },
  "harley-farms-goat-dairy-2027-02-02": {
   "from": "city",
@@ -649,6 +779,11 @@
   "img": "https://upload.wikimedia.org/wikipedia/commons/6/65/TheHotelCafe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "title": "Hotel Café"
  },
+ "houston-rockets-vs-dallas-mavericks-2027-01-01": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Toyota_Center_entr.jpg/960px-Toyota_Center_entr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Toyota Center"
+ },
  "ice-featuring-the-polar-express-at-gaylord-palms-2026-11-13": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gaylord-palms-2.jpg/960px-Gaylord-palms-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -659,6 +794,16 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Breckenridge_Main_Street.jpg/960px-Breckenridge_Main_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Breckenridge, Colorado"
  },
+ "iron-horse-pub-2027-01-15": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Reproduction_Waterfall_Wichita_Falls.jpg/960px-Reproduction_Waterfall_Wichita_Falls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Wichita Falls, Texas"
+ },
+ "isleta-new-mexico-bowl-2026-12-24": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/University_Stadium%2C_University_of_New_Mexico_Lobos_football_stadium.jpg/960px-University_Stadium%2C_University_of_New_Mexico_Lobos_football_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "University Stadium (Albuquerque)"
+ },
  "jack-daniel-s-new-year-s-eve-live-nashville-s-big-bash-2026-": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bicentenial_Capitol_Mall_Park.jpg/960px-Bicentenial_Capitol_Mall_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -666,13 +811,18 @@
  },
  "jacksonville-farmers-market-2026-12-09": {
   "from": "event",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Jacksonville_Landing%2C_Jacksonville_FL%2C_Southeast_view_20160706_1.jpg/960px-The_Jacksonville_Landing%2C_Jacksonville_FL%2C_Southeast_view_20160706_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "Jacksonville Landing"
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/DT_Jax_2022.jpg/960px-DT_Jax_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Downtown Jacksonville"
  },
  "jj-s-bohemia-2026-12-24": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Chattanooga%2C_Tennessee_%282023%29.jpg/960px-Chattanooga%2C_Tennessee_%282023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Chattanooga, Tennessee"
+ },
+ "joan-of-arc-parade-krewe-de-jeanne-d-arc-2027-01-06": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/French_Quarter%2C_looking_north_with_Mississippi_River_to_the_right_2011.jpg/960px-French_Quarter%2C_looking_north_with_Mississippi_River_to_the_right_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "French Quarter"
  },
  "kansas-city-chiefs-vs-san-francisco-49ers-2026-12-27": {
   "from": "city",
@@ -699,6 +849,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SLC_Skyline_2024.jpg/960px-SLC_Skyline_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Salt Lake City"
  },
+ "kinder-s-texas-bowl-2026-12-31": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Texas_medical_center.jpg/960px-Texas_medical_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Houston"
+ },
  "king-holiday-observance-mlk-day-2027-01-18": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Biden_at_Ebenezer_Baptist_Church_%2852635229253%29.jpg/960px-Biden_at_Ebenezer_Baptist_Church_%2852635229253%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -719,14 +874,44 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kansas_City_-_Downtown_-_panoramio_%2815%29.jpg/960px-Kansas_City_-_Downtown_-_panoramio_%2815%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Kansas City, Missouri"
  },
+ "krewe-du-vieux-parade-2027-01-23": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/French_Quarter%2C_looking_north_with_Mississippi_River_to_the_right_2011.jpg/960px-French_Quarter%2C_looking_north_with_Mississippi_River_to_the_right_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "French Quarter"
+ },
+ "krewe-of-artemis-parade-2027-01-29": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Downtown_Baton_Rouge%2C_Louisiana_from_Tiger_Stadium_%28LSU%29.jpg/960px-Downtown_Baton_Rouge%2C_Louisiana_from_Tiger_Stadium_%28LSU%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Baton Rouge, Louisiana"
+ },
+ "krewe-of-chewbacchus-parade-2027-01-16": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
+ },
+ "krewe-of-neptune-night-parade-2027-02-06": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/BiloxiLightHouseandVisitorsCenter.jpg/960px-BiloxiLightHouseandVisitorsCenter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Biloxi, Mississippi"
+ },
+ "krewe-of-spanish-town-mardi-gras-parade-2027-02-06": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Spanish_Town%2C_LA.png/960px-Spanish_Town%2C_LA.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Spanish Town, Baton Rouge, Louisiana"
+ },
  "la-fiesta-de-los-vaqueros-tucson-rodeo-2027-02-20": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/View_of_Tucson_from_Sentinel_Peak_2.jpg/960px-View_of_Tucson_from_Sentinel_Peak_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Tucson, Arizona"
  },
+ "la-poussi-re-cajun-dance-hall-2027-01-16": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Breaux_Bridge_Louisiana_Main_Street_2018.jpg/960px-Breaux_Bridge_Louisiana_Main_Street_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Breaux Bridge, Louisiana"
+ },
  "lagniappe-2026-12-12": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Miami%2C_Florida%2C_Skyline_4.jpg/960px-Miami%2C_Florida%2C_Skyline_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg/960px-Little_Havana%2C_Miami%2C_Florida_2021_-_Welcome.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Miami"
  },
  "lane-southern-orchards-2026-12-20": {
@@ -754,6 +939,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A2ATL20250614-0721_%28cropped%29.jpg/960px-A2ATL20250614-0721_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Atlanta"
  },
+ "launchpad-2027-01-15": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Albuquerque%2C_New_Mexico_skyline.jpg/960px-Albuquerque%2C_New_Mexico_skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Albuquerque, New Mexico"
+ },
  "lightnin-salvage-satchel-s-2026-12-16": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Gainesville%2C_FL_Downtown.jpg/960px-Gainesville%2C_FL_Downtown.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -769,15 +959,45 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Denver%2C_Colorado_skyline_%28cropped_3x5%29.jpg/960px-Denver%2C_Colorado_skyline_%28cropped_3x5%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Denver"
  },
+ "lobos-vs-grand-canyon-men-s-basketball-2027-01-23": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Pit_mainentrance.jpg/960px-Pit_mainentrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "The Pit (arena)"
+ },
+ "lockheed-martin-armed-forces-bowl-2026-12-23": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Southern_Methodist_vs._Texas_Christian_football_2019_01_%28opening_kickoff%29.jpg/960px-Southern_Methodist_vs._Texas_Christian_football_2019_01_%28opening_kickoff%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Amon G. Carter Stadium"
+ },
+ "loonees-comedy-corner-2027-01-23": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Colorado_Springs%2C_Colorado_%28cropped%29.jpg/960px-Colorado_Springs%2C_Colorado_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Colorado Springs, Colorado"
+ },
  "los-angeles-lakers-nba-basketball-2027-02-01": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Crypto.com_Arena_exterior_2023.jpg/960px-Crypto.com_Arena_exterior_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Crypto.com Arena"
  },
+ "los-ranchos-growers-market-winter-2027-01-09": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Village_Hall%2C_Los_Ranchos_de_Albuquerque_New_Mexico.jpg/960px-Village_Hall%2C_Los_Ranchos_de_Albuquerque_New_Mexico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Los Ranchos de Albuquerque, New Mexico"
+ },
+ "lowell-observatory-evening-stargazing-2027-01-20": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Clark_dome.jpg/960px-Clark_dome.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Lowell Observatory"
+ },
  "lower-broadway-honky-tonks-tootsie-s-robert-s-western-world-": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Nashville%2C_Tennessee_%28cropped%29.jpg/960px-Nashville%2C_Tennessee_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nashville_from_Cumberland_River_September_2026_005.jpg/960px-Nashville_from_Cumberland_River_September_2026_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Nashville, Tennessee"
+ },
+ "lulu-s-gulf-shores-2026-12-29": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gulf_Shores%2C_Alabama_%28beach%29.jpg/960px-Gulf_Shores%2C_Alabama_%28beach%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Gulf Shores, Alabama"
  },
  "lunar-new-year-celebration-at-disney-california-adventure-20": {
   "from": "venue",
@@ -794,6 +1014,16 @@
   "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Mallory_Square%2C_Key_West%2C_Florida.JPG/960px-Mallory_Square%2C_Key_West%2C_Florida.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Mallory Square"
  },
+ "mardi-gras-day-fat-tuesday-zulu-rex-2027-02-09": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
+ },
+ "mardi-gras-parade-weekend-endymion-bacchus-more-2027-02-04": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
+ },
  "martin-luther-king-jr-day-marade-2027-01-18": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Denver%2C_Colorado_skyline_%28cropped_3x5%29.jpg/960px-Denver%2C_Colorado_skyline_%28cropped_3x5%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -803,6 +1033,11 @@
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/FairfaxHigh_Dec2006.jpg/960px-FairfaxHigh_Dec2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Fairfax High School (Los Angeles)"
+ },
+ "meow-wolf-adulti-verse-night-2027-01-07": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Meow_Wolf_Santa_Fe_-_House_of_Eternal_Return.jpg/960px-Meow_Wolf_Santa_Fe_-_House_of_Eternal_Return.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "House of Eternal Return"
  },
  "mesa-theater-2027-01-15": {
   "from": "city",
@@ -901,7 +1136,7 @@
  },
  "motown-monday-at-the-5-spot-2026-12-28": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Nashville%2C_Tennessee_%28cropped%29.jpg/960px-Nashville%2C_Tennessee_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nashville_from_Cumberland_River_September_2026_005.jpg/960px-Nashville_from_Cumberland_River_September_2026_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Nashville, Tennessee"
  },
  "mount-dora-holiday-lights-2026-12-15": {
@@ -926,7 +1161,7 @@
  },
  "nashville-farmers-market-2026-12-26": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Nashville%2C_Tennessee_%28cropped%29.jpg/960px-Nashville%2C_Tennessee_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nashville_from_Cumberland_River_September_2026_005.jpg/960px-Nashville_from_Cumberland_River_September_2026_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Nashville, Tennessee"
  },
  "nashville-predators-vs-florida-panthers-new-year-s-day-2027-": {
@@ -959,10 +1194,25 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Downtown_Phoenix_Aerial_Looking_Northeast.jpg/960px-Downtown_Phoenix_Aerial_Looking_Northeast.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Phoenix, Arizona"
  },
+ "new-orleans-pelicans-vs-los-angeles-lakers-2026-12-31": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/New_Orleans_Arena%2C_exterior_view%2C_10_January_2022_%28cropped%29.jpg/960px-New_Orleans_Arena%2C_exterior_view%2C_10_January_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Smoothie King Center"
+ },
+ "new-year-s-eve-at-harborwalk-village-2026-12-31": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/View_of_Destin%2C_Florida_from_the_Destin_Harbor.jpg/960px-View_of_Destin%2C_Florida_from_the_Destin_Harbor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Destin, Florida"
+ },
  "new-year-s-eve-fireworks-on-16th-street-2026-12-31": {
   "from": "venue",
   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2006-04-23_-_16th_Street_Mall_from_D%26F_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "title": "16th Street (Denver)"
+ },
+ "new-year-s-eve-riverfront-celebration-fireworks-2026-12-31": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
  },
  "night-on-the-town-beaufort-2026-12-04": {
   "from": "city",
@@ -973,6 +1223,11 @@
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Aerial_view_of_the_Castillo_de_San_Marcos%2C_St._Augustine%2C_FL_2025-05-20.jpg/960px-Aerial_view_of_the_Castillo_de_San_Marcos%2C_St._Augustine%2C_FL_2025-05-20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "St. Augustine, Florida"
+ },
+ "no-l-acadien-au-village-2026-12-01": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Blackpot_2011_At_the_Microphone.jpg/960px-Blackpot_2011_At_the_Microphone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Acadian Village (park)"
  },
  "north-carolina-chinese-lantern-festival-2026-11-20": {
   "from": "city",
@@ -993,6 +1248,16 @@
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Oatman_highway.jpg/960px-Oatman_highway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Oatman, Arizona"
+ },
+ "ocean-springs-elks-krewe-unique-parades-2027-01-23": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Shrimpboats.JPG/960px-Shrimpboats.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Ocean Springs, Mississippi"
+ },
+ "ocean-springs-fresh-market-2027-01-02": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Shrimpboats.JPG/960px-Shrimpboats.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Ocean Springs, Mississippi"
  },
  "old-city-first-friday-2026-12-04": {
   "from": "city",
@@ -1031,8 +1296,13 @@
  },
  "paducah-beer-werks-2026-12-29": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Broadway_-_Paducah%2C_Kentucky.jpg/960px-Broadway_-_Paducah%2C_Kentucky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Paducah%2C_Kentucky_view_along_Broadway.jpg/960px-Paducah%2C_Kentucky_view_along_Broadway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Paducah, Kentucky"
+ },
+ "palafox-market-2026-12-26": {
+  "from": "city",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/Collage_of_images_from_around_Pensacola.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "title": "Pensacola, Florida"
  },
  "palm-springs-international-film-festival-2027-01-07": {
   "from": "city",
@@ -1043,6 +1313,11 @@
   "from": "event",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Palm_Springs_from_the_Museum_Trail.jpg/960px-Palm_Springs_from_the_Museum_Trail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Palm Springs, California"
+ },
+ "panini-senior-bowl-2027-01-30": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/South_Alabama_Hancock_Whitney_Stadium.jpg/960px-South_Alabama_Hancock_Whitney_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Hancock Whitney Stadium"
  },
  "pappy-harriet-s-pioneertown-palace-2027-02-07": {
   "from": "city",
@@ -1059,15 +1334,35 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Governor_Wolf_Attends_Opening_Ceremony_for_the_Pennsylvania_Farm_Show_%2832130813346%29.jpg/960px-Governor_Wolf_Attends_Opening_Ceremony_for_the_Pennsylvania_Farm_Show_%2832130813346%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Pennsylvania Farm Show"
  },
+ "pensacola-grand-mardi-gras-parade-2027-02-06": {
+  "from": "city",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/Collage_of_images_from_around_Pensacola.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "title": "Pensacola, Florida"
+ },
  "peppermill-concert-hall-2027-01-23": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2013-07-04_14_10_07_View_of_West_Wendover_in_Nevada_from_a_hill_to_the_west.jpg/960px-2013-07-04_14_10_07_View_of_West_Wendover_in_Nevada_from_a_hill_to_the_west.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "West Wendover, Nevada"
  },
+ "phunny-phorty-phellows-streetcar-ride-2027-01-06": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
+ },
+ "pier-park-new-year-s-eve-beach-ball-drop-2026-12-31": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Pier_Park%2C_Panama_City_Beach%2C_Florida_%2828035194226%29.jpg/960px-Pier_Park%2C_Panama_City_Beach%2C_Florida_%2828035194226%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Pier Park (Florida)"
+ },
  "pop-tarts-bowl-2026-12-29": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Camping_World_Stadium.jpg/960px-Camping_World_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Camping World Stadium"
+ },
+ "preservation-hall-2027-01-04": {
+  "from": "event",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/PreservationHall_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "title": "Preservation Hall"
  },
  "punch-line-sacramento-2027-01-29": {
   "from": "city",
@@ -1084,6 +1379,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Queen_Creek-Queen_Creek_Town_Hall.jpg/960px-Queen_Creek-Queen_Creek_Town_Hall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Queen Creek, Arizona"
  },
+ "r-veillon-dinners-2026-12-01": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
+ },
  "rancho-bar-7-2027-02-12": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Wickenberg_-Frontier_Street.jpg/960px-Wickenberg_-Frontier_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1094,15 +1394,30 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Reading_Terminal_Market_%2853587020195%29.jpg/960px-Reading_Terminal_Market_%2853587020195%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Reading Terminal Market"
  },
+ "rebirth-brass-band-tuesdays-at-the-maple-leaf-2027-01-05": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/OakStreetParty16June2007B.jpg/960px-OakStreetParty16June2007B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Maple Leaf Bar"
+ },
  "recordbar-2027-01-01": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kansas_City_-_Downtown_-_panoramio_%2815%29.jpg/960px-Kansas_City_-_Downtown_-_panoramio_%2815%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Kansas City, Missouri"
  },
+ "red-stick-farmers-market-2027-01-09": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Downtown_Baton_Rouge%2C_Louisiana_from_Tiger_Stadium_%28LSU%29.jpg/960px-Downtown_Baton_Rouge%2C_Louisiana_from_Tiger_Stadium_%28LSU%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Baton Rouge, Louisiana"
+ },
  "replay-lounge-2027-01-04": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lawrence%2C_KS_August_2025.jpg/960px-Lawrence%2C_KS_August_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Lawrence, Kansas"
+ },
+ "river-of-lights-2026-11-28": {
+  "from": "event",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Madisonville_lighthouse_2.JPG/960px-Madisonville_lighthouse_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Tchefuncte River Range Lights"
  },
  "riverfront-market-daytona-beach-2026-12-11": {
   "from": "city",
@@ -1189,6 +1504,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Santa_Barbara_Downtown_%28may_2012%29_%282%29_%28cropped%29.jpg/960px-Santa_Barbara_Downtown_%28may_2012%29_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Santa Barbara, California"
  },
+ "santa-fe-farmers-market-2027-01-16": {
+  "from": "event",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Santa_Fe_Railyard_%287729689888%29.jpg/960px-Santa_Fe_Railyard_%287729689888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Santa Fe Railyard"
+ },
  "santacon-nyc-2026-12-12": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1221,13 +1541,23 @@
  },
  "sec-championship-game-2026-12-05": {
   "from": "event",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2021-sec-championship-game-1536x1024.jpg/960px-2021-sec-championship-game-1536x1024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "2021 SEC Championship Game"
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/View_of_Mercedes-Benz_Stadium_from_Centennial_Olympic_Park_Drive.jpg/960px-View_of_Mercedes-Benz_Stadium_from_Centennial_Olympic_Park_Drive.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "2026 SEC Championship Game"
  },
  "seminole-hard-rock-winterfest-boat-parade-2026-12-12": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Skyline_of_Fort_Lauderdale%2C_Nov-15.jpg/960px-Skyline_of_Fort_Lauderdale%2C_Nov-15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Fort Lauderdale, Florida"
+ },
+ "servpro-first-responder-bowl-2027-01-02": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Gerald_J_Ford_Stadium.jpg/960px-Gerald_J_Ford_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Gerald J. Ford Stadium"
+ },
+ "seville-quarter-2026-12-26": {
+  "from": "city",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/Collage_of_images_from_around_Pensacola.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "title": "Pensacola, Florida"
  },
  "sf-sketchfest-2027-01-16": {
   "from": "city",
@@ -1239,15 +1569,20 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Florida_Citrus_Tower_at_Sunset_%28Clermont%2C_Florida_-_March_23%2C_2026%29.jpg/960px-Florida_Citrus_Tower_at_Sunset_%28Clermont%2C_Florida_-_March_23%2C_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Clermont, Florida"
  },
+ "slopper-at-gray-s-coors-tavern-2027-01-16": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pueblo%2C_Colorado.jpg/960px-Pueblo%2C_Colorado.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Pueblo, Colorado"
+ },
  "sloppy-joe-s-bar-2026-12-14": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sloppy_Joe%27s_Bar%2C_Key_West_2025-05-17.jpg/960px-Sloppy_Joe%27s_Bar%2C_Key_West_2025-05-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Sloppy Joe's"
  },
  "smalls-jazz-club-2026-12-01": {
-  "from": "venue",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Smalls_Paradise_postcard.jpg/960px-Smalls_Paradise_postcard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "Smalls Paradise"
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New York City"
  },
  "smith-s-olde-bar-2026-12-20": {
   "from": "city",
@@ -1304,6 +1639,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Steamboat_Springs_downtown.jpg/960px-Steamboat_Springs_downtown.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Steamboat Springs, Colorado"
  },
+ "stockyards-championship-rodeo-2027-01-15": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fort_Worth_Stockyards_June_2016_49_%28Cowtown_Coliseum%29.jpg/960px-Fort_Worth_Stockyards_June_2016_49_%28Cowtown_Coliseum%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Cowtown Coliseum"
+ },
  "sundance-film-festival-2027-01-21": {
   "from": "event",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Egyptian_Theatre_%282024%29-L1004366.jpg/960px-Egyptian_Theatre_%282024%29-L1004366.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1329,6 +1669,16 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/960px-Hollywood_sign_%288485145044%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Los Angeles"
  },
+ "taos-pueblo-christmas-eve-procession-christmas-day-dance-202": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Taos_Pueblo_2017-05-05.jpg/960px-Taos_Pueblo_2017-05-05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Taos Pueblo"
+ },
+ "teddy-s-juke-joint-2027-01-10": {
+  "from": "city",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/John_in_Korovniki_church_-_prophet_07_Zechariach_%28c._1654%2C_Yaroslavl%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "title": "Zachary"
+ },
  "tennessee-titans-vs-pittsburgh-steelers-2027-01-03": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Aerial_view_of_Nissan_Stadium_%28Tennessee_Titans%29.jpg/960px-Aerial_view_of_Nissan_Stadium_%28Tennessee_Titans%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1344,6 +1694,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/The_Baked_Potato_jazz_club_2015-01-31.jpg/960px-The_Baked_Potato_jazz_club_2015-01-31.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "The Baked Potato"
  },
+ "the-black-sheep-2027-01-22": {
+  "from": "event",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Black_sheep-1.jpg/960px-Black_sheep-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Black sheep"
+ },
  "the-blue-note-2027-01-01": {
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/The_blue_note_front_CoMo.jpg/960px-The_blue_note_front_CoMo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1356,7 +1711,7 @@
  },
  "the-bluebird-cafe-2026-12-25": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Nashville%2C_Tennessee_%28cropped%29.jpg/960px-Nashville%2C_Tennessee_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nashville_from_Cumberland_River_September_2026_005.jpg/960px-Nashville_from_Cumberland_River_September_2026_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Nashville, Tennessee"
  },
  "the-bottleneck-2027-01-04": {
@@ -1404,6 +1759,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A2ATL20250614-0721_%28cropped%29.jpg/960px-A2ATL20250614-0721_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Atlanta"
  },
+ "the-polar-express-grand-canyon-railway-2026-11-06": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/WilliamsDepot_WilliamsAZ.jpg/960px-WilliamsDepot_WilliamsAZ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Williams Depot"
+ },
  "the-rhythm-room-farewell-season-2027-02-11": {
   "from": "venue",
   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Rroom001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1428,6 +1788,11 @@
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Torrey_Pines_Golf_Course_plaque.jpg/960px-Torrey_Pines_Golf_Course_plaque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Torrey Pines Golf Course"
+ },
+ "the-spotted-cat-music-club-2027-01-03": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg/960px-New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "New Orleans"
  },
  "the-spur-bar-grill-2027-01-22": {
   "from": "city",
@@ -1464,6 +1829,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Aerial_view_of_Nissan_Stadium_%28Tennessee_Titans%29.jpg/960px-Aerial_view_of_Nissan_Stadium_%28Tennessee_Titans%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Nissan Stadium (Nashville)"
  },
+ "trinidad-lounge-2027-01-15": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Trinidad%2C_CO.jpg/960px-Trinidad%2C_CO.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Trinidad, Colorado"
+ },
  "tubac-festival-of-the-arts-2027-02-10": {
   "from": "venue",
   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tpshp-entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1499,6 +1869,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Gainesville%2C_FL_Downtown.jpg/960px-Gainesville%2C_FL_Downtown.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Gainesville, Florida"
  },
+ "urban-harvest-farmers-market-eastside-2027-01-02": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Texas_medical_center.jpg/960px-Texas_medical_center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Houston"
+ },
  "urban-lounge-2027-01-18": {
   "from": "city",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SLC_Skyline_2024.jpg/960px-SLC_Skyline_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1515,9 +1890,9 @@
   "title": "Delta Center"
  },
  "uvsa-tet-festival-2027-02-13": {
-  "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Huntington_Beach_CA_USA_%28cropped%29.jpg/960px-Huntington_Beach_CA_USA_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "Huntington Beach, California"
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Golden_West_College_Language_Arts_and_Social_Sciences_Building.jpg/960px-Golden_West_College_Language_Arts_and_Social_Sciences_Building.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Golden West College"
  },
  "valley-bar-2027-02-13": {
   "from": "city",
@@ -1539,6 +1914,11 @@
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/960px-Hollywood_sign_%288485145044%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Los Angeles"
  },
+ "very-merry-tucumcari-2026-12-01": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Quay_County_Courthouse.jpg/960px-Quay_County_Courthouse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Tucumcari, New Mexico"
+ },
  "village-vanguard-2026-12-01": {
   "from": "own",
   "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/Villagevanguard.jpg",
@@ -1548,6 +1928,11 @@
   "from": "venue",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/State_Farm_Stadium_2022.jpg/960px-State_Farm_Stadium_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "State Farm Stadium"
+ },
+ "waco-downtown-farmers-market-2027-01-09": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Downtown_Waco%2C_Texas_%2847622943371%29.jpg/960px-Downtown_Waco%2C_Texas_%2847622943371%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Waco, Texas"
  },
  "washington-monument-lighting-mount-vernon-place-2026-12-03": {
   "from": "venue",
@@ -1626,8 +2011,8 @@
  },
  "world-s-largest-menorah-lighting-grand-army-plaza-2026-12-04": {
   "from": "venue",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Grand_Army_Plaza_Brooklyn_New_York_August_2013.jpg/960px-Grand_Army_Plaza_Brooklyn_New_York_August_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "Grand Army Plaza"
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Grand_Army_Plaza_art_vc.jpg/960px-Grand_Army_Plaza_art_vc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Grand Army Plaza station"
  },
  "wrangler-national-finals-rodeo-nfr-2026-12-03": {
   "from": "venue",
@@ -1661,12 +2046,22 @@
  },
  "z100-s-jingle-ball-2026-2026-12-11": {
   "from": "venue",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Madison_Square_Garden_%28MSG%29_-_Full_%2848124330357%29.jpg/960px-Madison_Square_Garden_%28MSG%29_-_Full_%2848124330357%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "title": "Madison Square Garden"
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Infosys_Theater_at_Madison_Square_Garden_%2855558113244%29.jpg/960px-Infosys_Theater_at_Madison_Square_Garden_%2855558113244%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "The Theater at Madison Square Garden"
  },
  "zanies-comedy-night-club-2026-12-25": {
   "from": "city",
-  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Nashville%2C_Tennessee_%28cropped%29.jpg/960px-Nashville%2C_Tennessee_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nashville_from_Cumberland_River_September_2026_005.jpg/960px-Nashville_from_Cumberland_River_September_2026_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "title": "Nashville, Tennessee"
+ },
+ "zoo-lights-at-the-houston-zoo-2026-11-19": {
+  "from": "venue",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Houston_Zoo_Main_Entrance.jpg/960px-Houston_Zoo_Main_Entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Houston Zoo"
+ },
+ "zydeco-breakfast-at-buck-johnny-s-2027-01-16": {
+  "from": "city",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Breaux_Bridge_Louisiana_Main_Street_2018.jpg/960px-Breaux_Bridge_Louisiana_Main_Street_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "title": "Breaux Bridge, Louisiana"
  }
 }
