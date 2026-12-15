@@ -1,0 +1,2517 @@
+{
+ "events": [
+  {
+   "name_en": "Celebration in the Oaks",
+   "name_he": "חגיגת האורות באלונים – סיטי פארק",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "New Orleans City Park",
+   "start": "2026-11-27",
+   "end": "2027-01-01",
+   "confirmed": true,
+   "type": "holiday",
+   "tags": [
+    "night",
+    "family"
+   ],
+   "why": "יותר ממיליון נורות על עצי האלון העתיקים של סיטי פארק. מסורת החגים הכי גדולה בניו אורלינס.",
+   "tip": "הכרטיס הוא לרכב ($40, או $25 בערב 'Value Night'), אז נסיעה עם הרכב שלכם משתלמת. אין החזרים.",
+   "cost": "$40 לרכב (עד 8 אנשים)",
+   "url": "https://neworleanscitypark.org/visit-city-park/celebration-in-the-oaks/",
+   "coords": [
+    29.9857,
+    -90.0935
+   ]
+  },
+  {
+   "name_en": "Caroling in Jackson Square",
+   "name_he": "שירת חג המולד בג׳קסון סקוור",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "Jackson Square, French Quarter",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "confirmed": true,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "music",
+    "local",
+    "night"
+   ],
+   "why": "אלפי אנשים עם נרות שרים שירי חג בכיכר המפורסמת של הרובע הצרפתי, עם להקת ג׳אז. אווירה מקומית ומרגשת.",
+   "tip": "בשנים קודמות זה היה בערך 19:00-20:00 והשערים נפתחים מוקדם. מחלקים דפי שירים ונרות בכניסה.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.neworleans.com/holiday/holiday-traditions/caroling-in-jackson-square/",
+   "coords": [
+    29.9574,
+    -90.063
+   ]
+  },
+  {
+   "name_en": "Christmas Eve Bonfires on the Levee",
+   "name_he": "מדורות ערב חג המולד על הסוללה",
+   "state": "Louisiana",
+   "city": "Lutcher",
+   "venue": "Mississippi River levee, St. James Parish (Lutcher, Gramercy, Paulina)",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "local",
+    "night"
+   ],
+   "why": "מגדלי עץ ענקיים לאורך סוללת המיסיסיפי נשרפים יחד בליל חג המולד, כדי 'להאיר את הדרך לפפה נואל'. מסורת קייג׳ונית עתיקה ומטורפת.",
+   "tip": "ההדלקה בדרך כלל ב-19:00. בואו מוקדם וחנו לאורך River Road, יש פקקים ענקיים. 50 דק׳ מניו אורלינס. תאריך לפי המסורת השנתית.",
+   "cost": "חינם",
+   "url": "https://lariverparishes.com/bonfirecountry",
+   "coords": [
+    30.0371,
+    -90.7016
+   ]
+  },
+  {
+   "name_en": "Réveillon Dinners",
+   "name_he": "ארוחות ריווייון – תפריט חג קריאולי",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "Restaurants across the city (e.g. Tujague's, French Quarter)",
+   "start": "2026-12-01",
+   "end": "2027-01-06",
+   "confirmed": true,
+   "type": "food",
+   "tags": [
+    "food",
+    "local"
+   ],
+   "why": "מסורת קריאולית מהמאה ה-19: עשרות מסעדות מגישות ארוחת חג בכמה מנות במחיר קבוע. דרך טובה לטעום מסעדה טובה בזול יחסית.",
+   "tip": "בדקו ברשימה של New Orleans & Co אילו מסעדות משתתפות והזמינו מקום מראש, במיוחד לערב חג המולד.",
+   "cost": "בערך $40–$110 לאדם",
+   "url": "https://www.neworleans.com/blog/post/reveillon-dinners/",
+   "coords": [
+    29.9577,
+    -90.0617
+   ]
+  },
+  {
+   "name_en": "New Year's Eve Riverfront Celebration & Fireworks",
+   "name_he": "מסיבת סילבסטר חינם על הנהר + זיקוקים",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "Goldring Woldenberg Riverfront Park",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": true,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "music",
+    "night",
+    "young"
+   ],
+   "why": "הופעות חינם על גדת המיסיסיפי מ-21:00 ועד חצות, ואז זיקוקים מעל הנהר. ניו אורלינס בסילבסטר זו מסיבה של כל העיר.",
+   "tip": "הגיעו עד 20:30 כדי לתפוס מקום. אחרי חצות כולם עוברים לרובע הצרפתי – שמרו על התיק. אסור להכניס זכוכית.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.neworleans.com/events/holidays-seasonal/new-years-eve/",
+   "coords": [
+    29.9529,
+    -90.0643
+   ]
+  },
+  {
+   "name_en": "New Orleans Pelicans vs. Los Angeles Lakers",
+   "name_he": "פליקנס נגד לייקרס – NBA בסילבסטר",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "Smoothie King Center",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "night"
+   ],
+   "why": "משחק NBA בערב הסילבסטר ב-19:00 נגד הלייקרס. מסיים בדיוק בזמן לרוץ לזיקוקים על הנהר.",
+   "tip": "כרטיסים ביציע העליון זולים יותר אם קונים כמה ימים לפני. יש גם משחקי בית ב-2/1 (היט) וב-4/1 (מאבריקס).",
+   "cost": "כרטיסים מ-$30 בערך",
+   "url": "https://www.wafb.com/2026/08/13/new-orleans-pelicans-release-26-27-schedule/",
+   "coords": [
+    29.949,
+    -90.0821
+   ]
+  },
+  {
+   "name_en": "Allstate Sugar Bowl – CFP Semifinal",
+   "name_he": "שוגר בול – חצי גמר הפלייאוף בפוטבול המכללות",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "Caesars Superdome",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "young",
+    "night"
+   ],
+   "why": "חצי גמר הפלייאוף של פוטבול המכללות בסופרדום – אחד המשחקים הכי גדולים של העונה. כל העיר מלאה אוהדים.",
+   "tip": "כרטיסים יקרים; אפשר לראות בבר ליד הדום ולהרגיש את האווירה. בוחרים מלונות מראש – העיר מתמלאת.",
+   "cost": "כרטיסים מ-$150 בערך",
+   "url": "https://allstatesugarbowl.org/news/2026/2/3/game-dates.aspx",
+   "coords": [
+    29.9511,
+    -90.0812
+   ]
+  },
+  {
+   "name_en": "Joan of Arc Parade (Krewe de Jeanne d'Arc)",
+   "name_he": "מצעד ז׳אן ד׳ארק – פתיחת הקרנבל",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "French Quarter",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "local",
+    "night",
+    "music"
+   ],
+   "why": "בליל השנים-עשר (6/1) נפתחת עונת המרדי גרא. מצעד רגלי בהשראת ימי הביניים ברחובות הרובע הצרפתי, עם אבירים, מוזיקה ומתנות קטנות.",
+   "tip": "בשנים קודמות יצא ב-19:30. תאריך לפי המסורת (תמיד 6/1), השעה והמסלול עוד לא פורסמו ל-2027.",
+   "cost": "חינם",
+   "url": "https://www.mardigrasneworleans.com/parades/krewe-of-joan-of-arc",
+   "coords": [
+    29.9592,
+    -90.0593
+   ]
+  },
+  {
+   "name_en": "Phunny Phorty Phellows Streetcar Ride",
+   "name_he": "הפאני פורטי פלוז – רכבת החשמלית של ליל השנים-עשר",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "St. Charles streetcar line (from Willow St. car barn)",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "local",
+    "night",
+    "music"
+   ],
+   "why": "חבורה בתחפושות עולה על החשמלית ההיסטורית של סנט צ׳ארלס עם להקת כלי נשיפה ומכריזה שהקרנבל התחיל. מסורת מקומית מטורפת.",
+   "tip": "עמדו לאורך שדרת סנט צ׳ארלס בערב וחכו לחשמלית המקושטת. בשנים קודמות ב-19:00 בערך. תאריך לפי המסורת.",
+   "cost": "חינם",
+   "url": "https://mardigrasneworleans.com/parades/phunny-phorty-phellows",
+   "coords": [
+    29.9434,
+    -90.1294
+   ]
+  },
+  {
+   "name_en": "Krewe of Chewbacchus Parade",
+   "name_he": "מצעד צ׳ובאקוס – מצעד המדע-בדיוני",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "Marigny / Bywater",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "confirmed": true,
+   "type": "parade",
+   "tags": [
+    "free",
+    "young",
+    "night",
+    "local"
+   ],
+   "why": "מצעד גיקים ענק: מלחמת הכוכבים, דוקטור הו ותחפושות מטורפות עם תאורת LED. אחד המצעדים הכי צעירים ומשוגעים של הקרנבל.",
+   "tip": "מתחיל ב-19:00. בואו בתחפושת – כולם מחופשים. רוב הצופים עומדים ברחובות המריני.",
+   "cost": "חינם",
+   "url": "https://www.chewbacchus.org/parades/2027",
+   "coords": [
+    29.9636,
+    -90.0533
+   ]
+  },
+  {
+   "name_en": "Krewe du Vieux Parade",
+   "name_he": "מצעד קרו דו ויו – סאטירה למבוגרים",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "Marigny & French Quarter",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "young",
+    "night",
+    "music"
+   ],
+   "why": "מצעד רגלי עם עגלות שנמשכות ביד, להקות ברס וסאטירה פוליטית גסה. ממש לא לילדים, הכי 'ניו אורלינס מקומית' שיש.",
+   "tip": "תאריך משוער לפי השנים הקודמות (בדקו בסוף דצמבר). בשנים קודמות התחיל ב-18:30.",
+   "cost": "חינם",
+   "url": "https://www.mardigrasneworleans.com/news/mardi-gras-krewe-news",
+   "coords": [
+    29.9642,
+    -90.0569
+   ]
+  },
+  {
+   "name_en": "Mardi Gras Parade Weekend (Endymion, Bacchus & more)",
+   "name_he": "סוף השבוע הגדול של מרדי גרא – אנדימיון ובאקוס",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "St. Charles Ave & Mid-City parade routes",
+   "start": "2027-02-04",
+   "end": "2027-02-08",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "young",
+    "night",
+    "music"
+   ],
+   "why": "הסופ״ש הכי גדול של הקרנבל: מצעדי ענק עם עשרות קרונות, להקות מרשינג וחרוזים שעפים מכל כיוון.",
+   "tip": "לפי לוח הקרנבל 2027 (מרדי גרא ב-9/2) – אנדימיון בשבת 6/2 ובאקוס ביום ראשון 7/2, אבל לוח רשמי יפורסם בהמשך. לינה מתייקרת מאוד – הזמינו מוקדם.",
+   "cost": "חינם",
+   "url": "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/the-ultimate-mardi-gras-guide/",
+   "coords": [
+    29.9327,
+    -90.0797
+   ]
+  },
+  {
+   "name_en": "Mardi Gras Day (Fat Tuesday) – Zulu & Rex",
+   "name_he": "יום מרדי גרא – מצעדי זולו ורקס",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "St. Charles Ave & Canal St",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "young",
+    "music",
+    "local"
+   ],
+   "why": "שיא הקרנבל: מצעד זולו בבוקר, רקס אחריו, ותחפושות בכל רחוב. כל העיר יוצאת למסיבה אחת ענקית.",
+   "tip": "היום עצמו מאושר (9/2/2027), שעות המצעדים עוד זמניות. לכו לרובע המריני לראות את התחפושות של המקומיים.",
+   "cost": "חינם",
+   "url": "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/the-ultimate-mardi-gras-guide/",
+   "coords": [
+    29.9548,
+    -90.07
+   ]
+  },
+  {
+   "name_en": "The Spotted Cat Music Club",
+   "name_he": "ספוטד קאט – מועדון ג׳אז בפרנצ׳מן סטריט",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "623 Frenchmen St",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "weekly": "כל יום, מוזיקה חיה מאחה״צ (בערך 14:00) ועד מאוחר בלילה",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young",
+    "local"
+   ],
+   "why": "מועדון ג׳אז קטן וצפוף ברחוב פרנצ׳מן, עם להקות מוקדם אחר הצהריים ועד מאוחר בלילה. אנשים רוקדים סווינג בין השולחנות.",
+   "tip": "בדרך כלל בלי דמי כניסה אבל חובה לקנות משקה; מזומן בלבד. בואו מוקדם בערב לפני שזה מתפוצץ.",
+   "cost": "כניסה חופשית + משקה",
+   "url": "https://spottedcatmusicclub.com",
+   "coords": [
+    29.9644,
+    -90.0574
+   ]
+  },
+  {
+   "name_en": "d.b.a. New Orleans",
+   "name_he": "די.בי.איי – בר הופעות בפרנצ׳מן",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "618 Frenchmen St",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "weekly": "הופעות כל ערב",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young"
+   ],
+   "why": "בר מוזיקה חיה מ-2000 בלב פרנצ׳מן סטריט: ג׳אז מסורתי, פאנק, בראס בנד ו-R&B כל ערב.",
+   "tip": "חלק מההופעות בתשלום, בדקו את הלוח באתר. שלבו עם פסטיבל ברים לאורך הרחוב.",
+   "cost": "לפעמים חינם, לפעמים $10–$25",
+   "url": "https://www.explorelouisiana.com/nightlife/dba",
+   "coords": [
+    29.9643,
+    -90.0576
+   ]
+  },
+  {
+   "name_en": "Frenchmen Art Market",
+   "name_he": "שוק האמנות הלילי של פרנצ׳מן",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "619 Frenchmen St",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "weekly": "בדרך כלל חמישי-שני, 19:00 עד חצות-1:00",
+   "confirmed": false,
+   "type": "art",
+   "tags": [
+    "free",
+    "local",
+    "night"
+   ],
+   "why": "שוק לילי מואר בפנסים עם אמנים מקומיים, תכשיטים והדפסים, בין שני ברי ג׳אז. מתנה טובה למזכרת.",
+   "tip": "השעות משתנות, בדרך כלל חמישי-שני מ-19:00. בדקו לפני שאתם באים.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.neworleans.com/listing/frenchmen-art-bazaar/33895/amp/",
+   "coords": [
+    29.9645,
+    -90.0573
+   ]
+  },
+  {
+   "name_en": "Rebirth Brass Band Tuesdays at the Maple Leaf",
+   "name_he": "רבירת׳ בראס בנד – שלישי במייפל ליף",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "Maple Leaf Bar, 8316 Oak St",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "weekly": "כל יום שלישי, דלתות 22:00, הופעה 23:00",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young",
+    "local"
+   ],
+   "why": "להקת הברס הכי מפורסמת בעיר מנגנת בבר קטן באפטאון כל שלישי מאז 1991. מזיע, צפוף וממכר.",
+   "tip": "ההופעה מתחילה מאוחר (בערך 23:00). כדאי לבדוק באתר הבר שהם עדיין שם השבוע.",
+   "cost": "כרטיס כ-$20",
+   "url": "https://www.mapleleafbar.com/events/rebirth-brass-band-doors-10pm-shown11pm-20-3",
+   "coords": [
+    29.9475,
+    -90.1314
+   ]
+  },
+  {
+   "name_en": "Preservation Hall",
+   "name_he": "פרזרבציה הול – ג׳אז מסורתי",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "726 St. Peter St, French Quarter",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "weekly": "כמה הופעות כל ערב",
+   "confirmed": false,
+   "type": "concert",
+   "tags": [
+    "music",
+    "night"
+   ],
+   "why": "אולם ג׳אז קטן ומיתולוגי בלי במה ובלי מיקרופונים. הופעות קצרות של 45 דקות כמה פעמים בערב – ג׳אז ניו אורלינס במקור.",
+   "tip": "קנו כרטיס מראש באתר; הכרטיסים הזולים הם בעמידה. אין בר בפנים.",
+   "cost": "כרטיס כ-$25–$50",
+   "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-andrew-baham",
+   "coords": [
+    29.9583,
+    -90.0653
+   ]
+  },
+  {
+   "name_en": "Crescent City Farmers Market (Saturday)",
+   "name_he": "שוק האיכרים קרסנט סיטי – שבת",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "venue": "750 Carondelet St (Warehouse District)",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "weekly": "כל שבת, 8:00-12:00, כל השנה",
+   "confirmed": false,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "שוק איכרים של לואיזיאנה: פירות הדר, שרימפס טרי, פרלינים וקפה עם צ׳יקורי. ארוחת בוקר טובה וזולה.",
+   "tip": "המיקום זז בשנים האחרונות – בדקו את הכתובת באתר לפני שאתם יוצאים.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.louisianatravel.com/attractions/crescent-city-farmers-market",
+   "coords": [
+    29.9457,
+    -90.0729
+   ]
+  },
+  {
+   "name_en": "Red Stick Farmers Market",
+   "name_he": "שוק האיכרים רד סטיק",
+   "state": "Louisiana",
+   "city": "Baton Rouge",
+   "venue": "5th & Main St, downtown",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "weekly": "כל שבת, 8:00-12:00",
+   "confirmed": false,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "שוק של יותר מ-50 חקלאים מקומיים במרכז באטון רוז׳, ליד Main Street Market. טעימות, דבש, ירקות וקפה.",
+   "tip": "אם יורד גשם השוק עובר לחניון Galvez. אסור להביא כלבים.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.visitbatonrouge.com/blog/post/geaux-local-at-red-stick-farmers-market/",
+   "coords": [
+    30.4513,
+    -91.1866
+   ]
+  },
+  {
+   "name_en": "Teddy's Juke Joint",
+   "name_he": "הג׳וק ג׳וינט של טדי – בלוז אמיתי",
+   "state": "Louisiana",
+   "city": "Zachary",
+   "venue": "17001 Old Scenic Hwy",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "weekly": "להקות בסופ״ש, ערב מיקרופון פתוח ברביעי, ג׳אם בלוז בראשון",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "local",
+    "night"
+   ],
+   "why": "בר בלוז כפרי מ-1979 עם אורות חג המולד כל השנה. אחד הג׳וק ג׳וינטס האחרונים שעוד פועלים בדרום.",
+   "tip": "התקשרו או בדקו בפייסבוק לפני – הלו״ז משתנה. ג׳אם בלוז בערבי ראשון. 25 דק׳ מבאטון רוז׳.",
+   "cost": "כניסה זולה, משתנה לפי ערב",
+   "url": "https://www.wbrz.com/news/2-your-town-zachary-teddy-s-juke-joint-celebrates-local-history-music-tradition",
+   "coords": [
+    30.6249,
+    -91.2055
+   ]
+  },
+  {
+   "name_en": "Krewe of Artemis Parade",
+   "name_he": "מצעד קרו ארטמיס – מרדי גרא באטון רוז׳",
+   "state": "Louisiana",
+   "city": "Baton Rouge",
+   "venue": "Downtown Baton Rouge",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "confirmed": true,
+   "type": "parade",
+   "tags": [
+    "free",
+    "night",
+    "local"
+   ],
+   "why": "מצעד לילה של קרו נשים במרכז באטון רוז׳, מהמצעדים הגדולים של הקרנבל בבירה.",
+   "tip": "יוצא ב-19:00. פחות צפוף מניו אורלינס – קל יותר לתפוס חרוזים.",
+   "cost": "חינם",
+   "url": "https://www.visitbatonrouge.com/events/krewe-of-artemis-mardi-gras-parade/",
+   "coords": [
+    30.449,
+    -91.187
+   ]
+  },
+  {
+   "name_en": "Krewe of Spanish Town Mardi Gras Parade",
+   "name_he": "מצעד ספניש טאון – המצעד הוורוד",
+   "state": "Louisiana",
+   "city": "Baton Rouge",
+   "venue": "Spanish Town neighborhood, downtown",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "young",
+    "local"
+   ],
+   "why": "המצעד הכי פרוע ומצחיק של באטון רוז׳: הכל ורוד, פלמינגו וסאטירה. מסיבת רחוב ענקית של צעירים.",
+   "tip": "בדרך כלל בשבת שלפני מרדי גרא בצהריים – תאריך משוער, טרם פורסם רשמית.",
+   "cost": "חינם",
+   "url": "https://www.visitbatonrouge.com/events/mardi-gras/spanish-town-mardi-gras/",
+   "coords": [
+    30.456,
+    -91.183
+   ]
+  },
+  {
+   "name_en": "Blue Moon Saloon Cajun Jam",
+   "name_he": "ג׳אם קייג׳וני בבלו מון סלון",
+   "state": "Louisiana",
+   "city": "Lafayette",
+   "venue": "215 E Convent St",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "weekly": "ג׳אם קייג׳וני כל רביעי ערב; הופעות רביעי-ראשון",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "local",
+    "free",
+    "young"
+   ],
+   "why": "בכל רביעי מוזיקאים מקומיים יושבים במעגל ומנגנים אקורדיון וכינור קייג׳וני. אפשר לשתות, לרקוד ולהכיר מקומיים.",
+   "tip": "הבר גם הוסטל זול – אפשר לישון שם. בדקו את השעה באתר.",
+   "cost": "כניסה חופשית",
+   "url": "https://bluemoonpresents.com/web/events/cajun-jam-32/",
+   "coords": [
+    30.2236,
+    -92.0124
+   ]
+  },
+  {
+   "name_en": "Zydeco Breakfast at Buck & Johnny's",
+   "name_he": "ארוחת בוקר זיידקו בבאק אנד ג׳וניז",
+   "state": "Louisiana",
+   "city": "Breaux Bridge",
+   "venue": "100 Berard St",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "כל שבת, בערך 8:00/8:30-11:00",
+   "confirmed": false,
+   "type": "food",
+   "tags": [
+    "music",
+    "local",
+    "food"
+   ],
+   "why": "בבוקר שבת להקת זיידקו מנגנת ומקומיים רוקדים בין השולחנות בזמן שאוכלים גריטס עם אטופה סרטנים. חוויה שאין בשום מקום אחר.",
+   "tip": "כל הקודם זוכה, בואו לפני 8:30. דמי כניסה קטנים למוזיקה.",
+   "cost": "כניסה כ-$5 + אוכל",
+   "url": "https://www.cajuncountry.org/blog/post/buck-johnnys-world-famous-zydeco-breakfast/",
+   "coords": [
+    30.2733,
+    -91.8992
+   ]
+  },
+  {
+   "name_en": "Fred's Lounge Saturday Morning Broadcast",
+   "name_he": "פרד׳ס לאונג׳ – מסיבת בוקר שבת במאמו",
+   "state": "Louisiana",
+   "city": "Mamou",
+   "venue": "420 6th St",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "רק בשבת בבוקר, בערך 8:00/9:00-13:30",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "local",
+    "free"
+   ],
+   "why": "בר קטן שנפתח רק בבוקר שבת: להקה קייג׳ונית, שידור רדיו חי בצרפתית ואנשים רוקדים עם בירה ב-9 בבוקר. מסורת מאז שנות ה-60.",
+   "tip": "בואו בין 9:00 ל-13:00. מאמו כשעה מלפאייט – אפשר לשלב עם הג׳אם בסבוי באותו בוקר.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.npr.org/transcripts/1110667150",
+   "coords": [
+    30.6339,
+    -92.4189
+   ]
+  },
+  {
+   "name_en": "Savoy Music Center Saturday Cajun Jam",
+   "name_he": "ג׳אם קייג׳וני בחנות האקורדיונים של סבוי",
+   "state": "Louisiana",
+   "city": "Eunice",
+   "venue": "4413 US-190 E",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "כל שבת, 9:00-12:00",
+   "confirmed": false,
+   "type": "local",
+   "tags": [
+    "music",
+    "local",
+    "free"
+   ],
+   "why": "בחנות של בונה האקורדיונים מארק סבוי מתאספים מוזיקאים כל שבת בבוקר לנגן קייג׳ון. מביאים בודין ובירה, ממש אותנטי.",
+   "tip": "אפשר רק לשבת ולהקשיב. נחמד להביא משהו לשולחן. התקשרו לוודא.",
+   "cost": "חינם",
+   "url": "https://cajuntravel.com/events/savoy-music-jam/",
+   "coords": [
+    30.496,
+    -92.354
+   ]
+  },
+  {
+   "name_en": "Rendez-Vous des Cajuns at the Liberty Theater",
+   "name_he": "ראנדה-וו דה קייג׳ן – תוכנית רדיו בתיאטרון ליברטי",
+   "state": "Louisiana",
+   "city": "Eunice",
+   "venue": "Liberty Theater, 200 W Park Ave",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "שבת בערב (כשהתוכנית פעילה)",
+   "confirmed": false,
+   "type": "show",
+   "tags": [
+    "music",
+    "local"
+   ],
+   "why": "תוכנית רדיו חיה בצרפתית קייג׳ונית עם להקות קייג׳ון וזיידקו בתיאטרון ישן משנות ה-20. קוראים לה 'הגרנד אול אופרי של הקייג׳ונים'.",
+   "tip": "בעבר בשבת 18:00-19:30 וכרטיס של $5. התיאטרון נסגר ונפתח לסירוגין – חובה להתקשר (337-457-7389) לוודא.",
+   "cost": "כרטיס כ-$5",
+   "url": "https://64parishes.org/entry/liberty-theatre",
+   "coords": [
+    30.4945,
+    -92.418
+   ]
+  },
+  {
+   "name_en": "La Poussière Cajun Dance Hall",
+   "name_he": "לה פוסייר – אולם ריקודים קייג׳וני",
+   "state": "Louisiana",
+   "city": "Breaux Bridge",
+   "venue": "1215 Grand Pointe Ave",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "ריקודים בשבת בערב ובראשון אחה״צ",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "local",
+    "night"
+   ],
+   "why": "אולם ריקודים קייג׳וני משנת 1955 עם רצפת עץ מקורית. זוגות מבוגרים וצעירים רוקדים וולס וטו-סטפ ללהקה חיה.",
+   "tip": "מקומיים ישמחו ללמד אתכם לרקוד – פשוט תבקשו. בדקו את הלו״ז לפני.",
+   "cost": "דמי כניסה קטנים",
+   "url": "https://heartoflouisiana.com/la-poussiere/",
+   "coords": [
+    30.2805,
+    -91.8858
+   ]
+  },
+  {
+   "name_en": "Noël Acadien au Village",
+   "name_he": "חג מולד אקדי בכפר – אורות לפאייט",
+   "state": "Louisiana",
+   "city": "Lafayette",
+   "venue": "LARC's Acadian Village, 200 Greenleaf Dr",
+   "start": "2026-12-01",
+   "end": "2026-12-23",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "family",
+    "night",
+    "local",
+    "music"
+   ],
+   "why": "כפר אקדי היסטורי מואר באלפי נורות, עם מוזיקה קייג׳ונית חיה ואוכל מקומי. מסורת של לפאייט.",
+   "tip": "בשנים קודמות פתוח 1-23/12, כל ערב 17:30-21:00. תאריכי 2026 לא אושרו – בדקו.",
+   "cost": "כ-$10 (כ-$8 מראש)",
+   "url": "https://www.lafayettetravel.com/blog/stories/post/december-events-spotlight/",
+   "coords": [
+    30.177,
+    -92.087
+   ]
+  },
+  {
+   "name_en": "Mardi Gras of Southwest Louisiana – Twelfth Night",
+   "name_he": "ליל השנים-עשר בלייק צ׳ארלס – פתיחת הקרנבל",
+   "state": "Louisiana",
+   "city": "Lake Charles",
+   "venue": "Lake Charles Event Center",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "confirmed": false,
+   "type": "festival",
+   "tags": [
+    "local",
+    "night",
+    "music"
+   ],
+   "why": "פתיחת עונת הקרנבל של דרום-מערב לואיזיאנה: מצעד תלבושות ענק של כל הקרוז, תחפושות נוצצות ומוזיקה.",
+   "tip": "כרטיסים נמכרים באתר Zeffy. המקום והשעה ל-2027 עדיין לא אושרו (בשנה שעברה 18:00-22:00).",
+   "cost": "כרטיס בתשלום",
+   "url": "https://www.visitlakecharles.org/swlamardigras/",
+   "coords": [
+    30.2275,
+    -93.2245
+   ]
+  },
+  {
+   "name_en": "Eunice Courir de Mardi Gras",
+   "name_he": "קוריר דה מרדי גרא – מרוץ התרנגולות של יוניס",
+   "state": "Louisiana",
+   "city": "Eunice",
+   "venue": "Downtown Eunice",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "confirmed": false,
+   "type": "festival",
+   "tags": [
+    "local",
+    "free",
+    "music"
+   ],
+   "why": "מרדי גרא כפרי: רוכבים במסכות עוברים מחווה לחווה, מקבצים מצרכים לגאמבו ורודפים אחרי תרנגולות. משהו שלא תראו בשום מקום אחר.",
+   "tip": "הצופים מחכים במרכז העיר לחזרת הרוכבים אחה״צ, עם מוזיקה וריקודים. תאריך לפי יום מרדי גרא – בדקו את הלו״ז.",
+   "cost": "חינם",
+   "url": "https://www.explorelouisiana.com/events/cultural-event/cajun-country-courir-de-mardi-gras-chicken-run",
+   "coords": [
+    30.4944,
+    -92.4177
+   ]
+  },
+  {
+   "name_en": "Fort Worth Stock Show & Rodeo",
+   "name_he": "תערוכת הבקר והרודיאו של פורט וורת׳",
+   "state": "Texas",
+   "city": "Fort Worth",
+   "venue": "Will Rogers Memorial Center & Dickies Arena",
+   "start": "2027-01-15",
+   "end": "2027-02-06",
+   "confirmed": false,
+   "type": "rodeo",
+   "tags": [
+    "local",
+    "farm",
+    "music"
+   ],
+   "why": "23 ימים של רודיאו, תערוכת חיות משק ענקית ובקר לונגהורן, יריד ודוכני אוכל. אחד הרודיאו הגדולים והוותיקים באמריקה.",
+   "tip": "כניסה לשטח זולה; לרודיאו צריך כרטיס נפרד. בערבי חול זול יותר. תאריכים לפי אתרי כרטיסים – אמתו באתר הרשמי.",
+   "cost": "כניסה לשטח כ-$15–$20, רודיאו מ-$30",
+   "url": "https://www.cbsnews.com/texas/news/2026-fort-worth-stock-show-and-rodeo-what-to-know",
+   "coords": [
+    32.747,
+    -97.368
+   ]
+  },
+  {
+   "name_en": "Stockyards Championship Rodeo",
+   "name_he": "רודיאו האליפות של הסטוקיארדס",
+   "state": "Texas",
+   "city": "Fort Worth",
+   "venue": "Cowtown Coliseum, 121 E Exchange Ave",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "weekly": "כל שישי ושבת ב-19:30 (לפעמים גם 13:30)",
+   "confirmed": false,
+   "type": "rodeo",
+   "tags": [
+    "local",
+    "night"
+   ],
+   "why": "הרודיאו היחיד בעולם שפועל כל השנה: רכיבה על שוורים, פרשים ולאסו באולם היסטורי משנת 1908.",
+   "tip": "קנו באתר AXS או בקופה (אותו מחיר). שלבו עם ארוחת סטייק ובירה ברחוב Exchange.",
+   "cost": "כרטיס כ-$25–$40",
+   "url": "https://www.fortworthstockyards.org/business/stockyards-championship-rodeo",
+   "coords": [
+    32.7889,
+    -97.3478
+   ]
+  },
+  {
+   "name_en": "Fort Worth Herd Cattle Drive",
+   "name_he": "מעבר עדר הלונגהורנים בסטוקיארדס",
+   "state": "Texas",
+   "city": "Fort Worth",
+   "venue": "E Exchange Ave, Stockyards",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "weekly": "כל יום ב-11:30 וב-16:00 (תלוי מזג אוויר)",
+   "confirmed": true,
+   "type": "local",
+   "tags": [
+    "free",
+    "farm",
+    "local",
+    "family"
+   ],
+   "why": "קאובויז אמיתיים מובילים עדר שוורי לונגהורן עם קרניים ענקיות באמצע הרחוב. תמונה טקסנית קלאסית.",
+   "tip": "עמדו ליד Exchange Ave מול בניין הבורסה כ-10 דק׳ לפני. לא מתקיים בחג המולד.",
+   "cost": "חינם",
+   "url": "https://www.fortworthstockyards.org/faq/cattle-drive-times-locations",
+   "coords": [
+    32.7894,
+    -97.347
+   ]
+  },
+  {
+   "name_en": "Billy Bob's Texas Live Bull Riding",
+   "name_he": "רכיבה על שוורים בבילי בובס – הונקי-טונק הגדול בעולם",
+   "state": "Texas",
+   "city": "Fort Worth",
+   "venue": "Billy Bob's Texas, 2520 Rodeo Plaza",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "רכיבה על שוורים בשישי ושבת בערב (בערך 21:00 ו-22:00)",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young"
+   ],
+   "why": "ההונקי-טונק הכי גדול בעולם: הופעות קאנטרי, רחבת ריקודים ענקית ורכיבה על שוורים אמיתית בתוך המועדון.",
+   "tip": "בסופ״ש צריך לקנות כרטיס כניסה להופעה, ואת הרכיבה על שוורים משלמים בנפרד במזומן. כדאי לקנות מראש.",
+   "cost": "כניסה מ-$15–$30 + כ-$8 לשוורים",
+   "url": "https://www.billybobstexas.com/bull-riding/",
+   "coords": [
+    32.788,
+    -97.3492
+   ]
+  },
+  {
+   "name_en": "Lockheed Martin Armed Forces Bowl",
+   "name_he": "בול הכוחות המזוינים – פוטבול מכללות",
+   "state": "Texas",
+   "city": "Fort Worth",
+   "venue": "Amon G. Carter Stadium (TCU)",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "young"
+   ],
+   "why": "משחק בול של פוטבול מכללות (UTSA נגד Air Force) באצטדיון של TCU. אווירה של מכללה אמריקאית בזול.",
+   "tip": "כרטיסים זולים בדרך כלל באתרי יד שנייה ביום המשחק.",
+   "cost": "כרטיסים מ-$20 בערך",
+   "url": "https://espnpressroom.com/press-release/espn-events-sets-2026-27-college-football-bowl-slate/",
+   "coords": [
+    32.7097,
+    -97.3681
+   ]
+  },
+  {
+   "name_en": "Goodyear Cotton Bowl Classic – CFP Quarterfinal",
+   "name_he": "קוטון בול – רבע גמר הפלייאוף",
+   "state": "Texas",
+   "city": "Arlington",
+   "venue": "AT&T Stadium",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "young"
+   ],
+   "why": "רבע גמר פלייאוף פוטבול המכללות (נוטרדאם) ביום השנה החדשה, באצטדיון הענק של הדאלאס קאובויז.",
+   "tip": "הכרטיסים הראשיים נמכרו; יש באתרי יד שנייה. שווה גם לבוא רק למסיבת האוהדים ליד האצטדיון.",
+   "cost": "כרטיסים מ-$100 בערך",
+   "url": "https://www.cottonbowl.com/news/2026/2/3/football-game-dates-set-for-the-91st-92nd-goodyear-cotton-bowl-classics.aspx",
+   "coords": [
+    32.7473,
+    -97.0945
+   ]
+  },
+  {
+   "name_en": "SERVPRO First Responder Bowl",
+   "name_he": "פירסט רספונדר בול – פוטבול מכללות",
+   "state": "Texas",
+   "city": "Dallas",
+   "venue": "Gerald J. Ford Stadium (SMU)",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "young"
+   ],
+   "why": "משחק בול (ממפיס נגד לואיזיאנה טק) באצטדיון קטן ונעים בקמפוס SMU. פוטבול אמריקאי במחיר נמוך.",
+   "tip": "כרטיסים זולים, אפשר לקנות ביום המשחק. הקמפוס יפה לטיול לפני.",
+   "cost": "כרטיסים מ-$20 בערך",
+   "url": "https://www.firstresponderbowl.com/news/2026/6/3/servpro-first-responder-bowl-to-be-played-saturday-january-2",
+   "coords": [
+    32.8378,
+    -96.783
+   ]
+  },
+  {
+   "name_en": "Dallas Mavericks vs. Miami Heat",
+   "name_he": "דאלאס מאבריקס נגד מיאמי היט – NBA",
+   "state": "Texas",
+   "city": "Dallas",
+   "venue": "American Airlines Center",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "night"
+   ],
+   "why": "משחק NBA בדאלאס – הביקור היחיד של מיאמי בעונה. יש גם משחקי בית ב-7/1 וב-8/1.",
+   "tip": "הכרטיסים הזולים ביציע העליון; קנו כמה ימים לפני באפליקציה.",
+   "cost": "כרטיסים מ-$25 בערך",
+   "url": "https://www.nba.com/mavs/news/1029293",
+   "coords": [
+    32.7905,
+    -96.8103
+   ]
+  },
+  {
+   "name_en": "Dallas Stars vs. Detroit Red Wings",
+   "name_he": "דאלאס סטארס נגד דטרויט – הוקי NHL",
+   "state": "Texas",
+   "city": "Dallas",
+   "venue": "American Airlines Center",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "confirmed": false,
+   "type": "sports",
+   "tags": [
+    "night"
+   ],
+   "why": "משחק הוקי קרח NHL – מהיר, אלים ומלהיב, חוויה אמריקאית שלא רואים בארץ.",
+   "tip": "התאריך לפי לוח אירועים של דאלאס – אמתו באתר הקבוצה. מקומות עליונים זולים.",
+   "cost": "כרטיסים מ-$30 בערך",
+   "url": "https://www.dallassports.org/id/events/dallas-stars-vs-detroit-red-wings-2/",
+   "coords": [
+    32.7905,
+    -96.8103
+   ]
+  },
+  {
+   "name_en": "Adair's Saloon",
+   "name_he": "אדיירז סלון – קאנטרי חי בדיפ אלום",
+   "state": "Texas",
+   "city": "Dallas",
+   "venue": "2624 Commerce St, Deep Ellum",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "weekly": "מוזיקה חיה כל ערב",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young",
+    "free"
+   ],
+   "why": "בר דייב מלוכלך ואהוב עם כתובות על הקירות, המבורגר טוב והופעות קאנטרי כל ערב. מרכז הבילוי הצעיר דיפ אלום.",
+   "tip": "בחול בדרך כלל בלי כניסה, בסופ״ש כ-$5. הסתובבו ברחוב – יש עוד הרבה ברים עם מוזיקה.",
+   "cost": "בחול חינם, בסופ״ש כ-$5",
+   "url": "https://www.dallasobserver.com/location/adairs-saloon-6444415/",
+   "coords": [
+    32.7838,
+    -96.7848
+   ]
+  },
+  {
+   "name_en": "Christmas at the Silos",
+   "name_he": "חג המולד במגנוליה סילוס",
+   "state": "Texas",
+   "city": "Waco",
+   "venue": "Magnolia Market at the Silos, 601 Webster Ave",
+   "start": "2026-11-29",
+   "end": "2026-12-31",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "family",
+    "free",
+    "food"
+   ],
+   "why": "המתחם של צ׳יפ וג׳ואנה (Fixer Upper) מקושט לחג, עם עץ ענק, משאיות אוכל ואורות בערב.",
+   "tip": "התאריכים לפי דף האירועים של מגנוליה – השנה לא מצוינת. בשנה שעברה זה נגמר ב-20/12, אז בדקו.",
+   "cost": "כניסה חופשית",
+   "url": "https://magnolia.com/visit/events/christmas-at-the-silos",
+   "coords": [
+    31.5523,
+    -97.1289
+   ]
+  },
+  {
+   "name_en": "Waco Downtown Farmers Market",
+   "name_he": "שוק האיכרים של מרכז וואקו",
+   "state": "Texas",
+   "city": "Waco",
+   "venue": "Downtown Waco",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "weekly": "כל שבת, 9:00-13:00",
+   "confirmed": false,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "שוק חקלאים מקומיים כל השנה: בשר, ביצים, ירקות, לחם ומאפים, ומוזיקה חיה.",
+   "tip": "המיקום השתנה בין השנים – בדקו את הכתובת המעודכנת באתר Marketspread.",
+   "cost": "כניסה חופשית",
+   "url": "https://marketspread.com/market/12458/waco-downtown-farmers-market",
+   "coords": [
+    31.5561,
+    -97.1376
+   ]
+  },
+  {
+   "name_en": "Austin Trail of Lights",
+   "name_he": "שביל האורות של אוסטין",
+   "state": "Texas",
+   "city": "Austin",
+   "venue": "Zilker Park",
+   "start": "2026-12-10",
+   "end": "2026-12-23",
+   "confirmed": true,
+   "type": "holiday",
+   "tags": [
+    "night",
+    "free",
+    "family"
+   ],
+   "why": "שביל של יותר מקילומטר עם מיצבי אור ענקיים בפארק זילקר, ליד עץ החג הענק של אוסטין.",
+   "tip": "ערבי חינם: 10, 11, 13-17 בדצמבר. חניה רק בהזמנה מראש – או קחו שאטל. 19:00-22:00.",
+   "cost": "חינם בחלק מהערבים, אחרת בתשלום",
+   "url": "https://www.austintexas.gov/ace/events/trail-lights",
+   "coords": [
+    30.2669,
+    -97.7729
+   ]
+  },
+  {
+   "name_en": "Armadillo Christmas Bazaar",
+   "name_he": "בזאר חג המולד ארמדילו",
+   "state": "Texas",
+   "city": "Austin",
+   "venue": "Palmer Events Center",
+   "start": "2026-12-12",
+   "end": "2026-12-21",
+   "confirmed": true,
+   "type": "market",
+   "tags": [
+    "music",
+    "local"
+   ],
+   "why": "שוק אמנים של אוסטין משנות ה-70 עם מוזיקה חיה כל יום ובר. מתנות מקוריות ואווירה של אוסטין הישנה.",
+   "tip": "הכרטיס מאפשר כניסה חוזרת. בואו לקראת ערב בשביל ההופעות.",
+   "cost": "כרטיס כ-$10–$15",
+   "url": "https://armadillobazaar.com/info/",
+   "coords": [
+    30.2593,
+    -97.7518
+   ]
+  },
+  {
+   "name_en": "Broken Spoke Two-Step Lessons",
+   "name_he": "שיעורי טו-סטפ בברוקן ספוק",
+   "state": "Texas",
+   "city": "Austin",
+   "venue": "3201 S Lamar Blvd",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "weekly": "שיעורי ריקוד רביעי-שבת 20:00-21:00, להקה אחר כך",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "local",
+    "young"
+   ],
+   "why": "הונקי-טונק אגדי משנת 1964: שיעור ריקוד טקסני ואז להקת קאנטרי חיה. הכי אוסטין שיש.",
+   "tip": "הגיעו עד 19:30 להרשמה לשיעור. השיעור במזומן בלבד.",
+   "cost": "שיעור $10 + דמי כניסה",
+   "url": "https://www.brokenspokeaustintx.net/dance-lessons",
+   "coords": [
+    30.2412,
+    -97.7843
+   ]
+  },
+  {
+   "name_en": "The White Horse",
+   "name_he": "הוויט הורס – הונקי-טונק צעיר באיסט אוסטין",
+   "state": "Texas",
+   "city": "Austin",
+   "venue": "500 Comal St, East Austin",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "weekly": "מוזיקה חיה כמעט כל ערב; שיעור ריקוד חמישי-שבת 19:00",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young",
+    "local"
+   ],
+   "why": "הונקי-טונק של צעירים במזרח אוסטין: קאנטרי חי כמעט כל ערב, זוגות רוקדים טו-סטפ ומשאית טאקו בחוץ.",
+   "tip": "שיעור טו-סטפ חינם (על בסיס תרומה) בחמישי-שבת ב-19:00. אחרי 19:30 יש כניסה.",
+   "cost": "כניסה זולה; שיעור על בסיס תרומה",
+   "url": "https://texashighways.com/culture/master-the-texas-two-step/",
+   "coords": [
+    30.2616,
+    -97.7278
+   ]
+  },
+  {
+   "name_en": "The Continental Club",
+   "name_he": "הקונטיננטל קלאב – רחוב סאות׳ קונגרס",
+   "state": "Texas",
+   "city": "Austin",
+   "venue": "1315 S Congress Ave",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "weekly": "הופעות כל ערב, להקות קבועות בימים קבועים",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "local"
+   ],
+   "why": "מועדון אגדי מ-1955 עם להקות קבועות שמנגנות באותו ערב כל שבוע – רוקבילי, קאנטרי ובלוז. במה קטנה ואווירה חמה.",
+   "tip": "הופעות 'שעה שמחה' מוקדמות לפעמים חינם. אחרי 21:00 יש כניסה. גיל 21+.",
+   "cost": "כניסה כ-$7–$25",
+   "url": "https://www.austinchronicle.com/locations/continental-club-44615",
+   "coords": [
+    30.2508,
+    -97.7494
+   ]
+  },
+  {
+   "name_en": "Texas Farmers' Market at Mueller",
+   "name_he": "שוק האיכרים במולר",
+   "state": "Texas",
+   "city": "Austin",
+   "venue": "Mary Elizabeth Branch Park, 2006 Philomena St",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "weekly": "כל יום ראשון, 10:00-14:00",
+   "confirmed": true,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "שוק חקלאים גדול ביום ראשון עם חוות מסביב לאוסטין, טאקו, קפה ומוזיקה חיה.",
+   "tip": "מתקיים בכל מזג אוויר. בואו רעבים – יש הרבה דוכני אוכל.",
+   "cost": "כניסה חופשית",
+   "url": "https://texasfarmersmarket.org/mueller",
+   "coords": [
+    30.2985,
+    -97.705
+   ]
+  },
+  {
+   "name_en": "Esther's Follies",
+   "name_he": "אסתר׳ס פוליז – קומדיה ומערכונים",
+   "state": "Texas",
+   "city": "Austin",
+   "venue": "525 E 6th St",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "weekly": "חמישי 19:00, שישי ושבת 19:00 ו-21:00",
+   "confirmed": false,
+   "type": "comedy",
+   "tags": [
+    "night",
+    "young"
+   ],
+   "why": "תיאטרון קומדיה ומערכונים פוליטיים עם קסמים ברחוב השישי. מוסד של אוסטין כבר 45 שנה.",
+   "tip": "קנו כרטיס באתר מראש. אחרי ההופעה אתם בדיוק בלב חיי הלילה של 6th Street.",
+   "cost": "כרטיס כ-$30–$35",
+   "url": "https://esthersfollies.com/tickets",
+   "coords": [
+    30.2672,
+    -97.7378
+   ]
+  },
+  {
+   "name_en": "Kinder's Texas Bowl",
+   "name_he": "טקסס בול – פוטבול מכללות",
+   "state": "Texas",
+   "city": "Houston",
+   "venue": "NRG Stadium",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "young"
+   ],
+   "why": "בול של פוטבול מכללות (בילור נגד מיזורי) בערב הסילבסטר ב-18:30. מסיים מוקדם מספיק לחגוג.",
+   "tip": "כרטיסים באתרי יד שנייה לפעמים זולים מאוד ביום המשחק.",
+   "cost": "כרטיסים מ-$25 בערך",
+   "url": "https://www.ky3.com/2026/12/06/mizzou-play-baylor-kinders-texas-bowl-dec-31/",
+   "coords": [
+    29.6847,
+    -95.4107
+   ]
+  },
+  {
+   "name_en": "Zoo Lights at the Houston Zoo",
+   "name_he": "זו לייטס – אורות בגן החיות של יוסטון",
+   "state": "Texas",
+   "city": "Houston",
+   "venue": "Houston Zoo, Hermann Park",
+   "start": "2026-11-19",
+   "end": "2027-01-03",
+   "confirmed": true,
+   "type": "holiday",
+   "tags": [
+    "night",
+    "family"
+   ],
+   "why": "גן החיות של יוסטון מואר במיליוני נורות, עם מנהרות אור ושוקו חם.",
+   "tip": "כרטיסים רק אונליין. סגור ב-9/12 ובערב חג המולד. 17:30-22:30.",
+   "cost": "כרטיס כ-$25–$35",
+   "url": "https://www.houstonzoo.org/events/txu-energy-presents-zoo-lights",
+   "coords": [
+    29.7144,
+    -95.3901
+   ]
+  },
+  {
+   "name_en": "Urban Harvest Farmers Market (Eastside)",
+   "name_he": "שוק האיכרים אורבן הארבסט",
+   "state": "Texas",
+   "city": "Houston",
+   "venue": "Eastside St & Richmond Ave (Upper Kirby)",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "weekly": "כל שבת, 8:00-12:00, כל השנה",
+   "confirmed": false,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "שוק האיכרים הגדול של יוסטון: חוות מטקסס, אוכל ובירה מקומית בבוקר שבת.",
+   "tip": "הכתובת המדויקת משתנה בין האתרים – חפשו את החניון ליד Richmond ו-Buffalo Speedway.",
+   "cost": "כניסה חופשית",
+   "url": "https://visithoustontexas.com/taste-houston/local-picks/best-bites/best-farmers-markets-houston/",
+   "coords": [
+    29.7342,
+    -95.4275
+   ]
+  },
+  {
+   "name_en": "Houston Rockets vs. Dallas Mavericks",
+   "name_he": "יוסטון רוקטס נגד דאלאס – NBA ביום השנה החדשה",
+   "state": "Texas",
+   "city": "Houston",
+   "venue": "Toyota Center",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "confirmed": false,
+   "type": "sports",
+   "tags": [
+    "night"
+   ],
+   "why": "דרבי טקסני ב-NBA ביום השנה החדשה. יש עוד משחק בית ב-3/1.",
+   "tip": "התאריך לפי לוחות לא רשמיים – אמתו באתר הרוקטס.",
+   "cost": "כרטיסים מ-$25 בערך",
+   "url": "https://www.nba.com/rockets/schedule?Location=Home",
+   "coords": [
+    29.7508,
+    -95.3621
+   ]
+  },
+  {
+   "name_en": "Big Texan Steak Ranch 72 oz Challenge",
+   "name_he": "אתגר הסטייק של 2 ק״ג בביג טקסן",
+   "state": "Texas",
+   "city": "Amarillo",
+   "venue": "Big Texan Steak Ranch, 7701 I-40 E",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "weekly": "כל יום, צהריים וערב",
+   "confirmed": false,
+   "type": "food",
+   "tags": [
+    "food",
+    "local",
+    "night"
+   ],
+   "why": "מסעדת קאובוי מטורפת על כביש 66: מי שגומר סטייק של 72 אונקיות עם התוספות בשעה – לא משלם. אפשר גם סתם לבוא לראות.",
+   "tip": "משלמים $72 מראש ומקבלים החזר רק אם מסיימים. מומלץ לחלוק מנה רגילה ולצפות במתמודדים.",
+   "cost": "האתגר $72; מנות רגילות $20–$40",
+   "url": "https://www.visitamarillo.com/sp/man-versus-steak",
+   "coords": [
+    35.1925,
+    -101.754
+   ]
+  },
+  {
+   "name_en": "GoldenLight Cantina",
+   "name_he": "גולדן לייט קנטינה – הופעות על כביש 66",
+   "state": "Texas",
+   "city": "Amarillo",
+   "venue": "2906 SW 6th Ave (Route 66)",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "הופעות כל סוף שבוע ובחלק מימי החול",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "local",
+    "night"
+   ],
+   "why": "בר הופעות ליד מסעדת ההמבורגרים הוותיקה של כביש 66 (מ-1946). קאנטרי טקסני ורד דירט בסופ״ש.",
+   "tip": "אכלו המבורגר בקפה הסמוך לפני ההופעה. בדקו את הלו״ז באתר.",
+   "cost": "כניסה זולה, משתנה",
+   "url": "https://visitamarillo.com/things-to-do/route-66/amarillo-route-66-historic-district/",
+   "coords": [
+    35.2086,
+    -101.8705
+   ]
+  },
+  {
+   "name_en": "Iron Horse Pub",
+   "name_he": "איירון הורס פאב – מוזיקה חיה בוויצ׳יטה פולס",
+   "state": "Texas",
+   "city": "Wichita Falls",
+   "venue": "615 8th St, downtown",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "weekly": "הופעות בעיקר שישי ושבת",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "local",
+    "night"
+   ],
+   "why": "פאב אירי במרכז וויצ׳יטה פולס שהציג אלפי להקות מאז 2000. נבחר לאחד ממקומות ההופעה הטובים בטקסס.",
+   "tip": "בערבי הופעות יש לפעמים כניסה (כ-$7). בדקו ב-Songkick מי מנגן.",
+   "cost": "חינם עד כ-$10",
+   "url": "https://discoverwichitafalls.com/destination-item/iron-horse-pub/",
+   "coords": [
+    33.9137,
+    -98.492
+   ]
+  },
+  {
+   "name_en": "Pier Park New Year's Eve Beach Ball Drop",
+   "name_he": "הורדת כדור החוף בסילבסטר – פנמה סיטי ביץ׳",
+   "state": "Florida",
+   "city": "Panama City Beach",
+   "venue": "Pier Park",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": true,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "music",
+    "night",
+    "young"
+   ],
+   "why": "במקום כדור זכוכית – כדור חוף ענק יורד בחצות, עם זיקוקים מעל המזח ולהקה חיה. עשרות אלפי אנשים.",
+   "tip": "בשנה שעברה השערים נפתחו ב-16:00. החניה מתמלאת מוקדם – בואו לפני 20:00.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.visitpanamacitybeach.com/events/holiday-events/new-years-eve/",
+   "coords": [
+    30.2183,
+    -85.871
+   ]
+  },
+  {
+   "name_en": "New Year's Eve at HarborWalk Village",
+   "name_he": "סילבסטר בהארבורווק – דסטין",
+   "state": "Florida",
+   "city": "Destin",
+   "venue": "HarborWalk Village, Destin Harbor",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "music",
+    "night"
+   ],
+   "why": "מסיבה על טיילת הנמל עם מוזיקה חיה, זיקוקים ב-20:00 ובחצות מעל מפרץ דסטין.",
+   "tip": "הטיילת חינם, אבל חלק מהברים גובים כניסה בסילבסטר. 19:00-1:00.",
+   "cost": "כניסה חופשית לטיילת",
+   "url": "https://business.destinchamber.com/events/details/new-year-s-eve-at-harborwalk-village-57491",
+   "coords": [
+    30.3936,
+    -86.5114
+   ]
+  },
+  {
+   "name_en": "Flora-Bama Polar Bear Dip",
+   "name_he": "קפיצת דוב הקוטב בפלורה-באמה",
+   "state": "Florida",
+   "city": "Perdido Key",
+   "venue": "Flora-Bama, 17401 Perdido Key Dr",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "confirmed": false,
+   "type": "festival",
+   "tags": [
+    "young",
+    "free",
+    "local",
+    "music"
+   ],
+   "why": "אלפי אנשים בתחפושות קופצים למים הקרים של המפרץ בצהרי ה-1/1. מי שנכנס עד הסוף מקבל בירה. מסורת של 40+ שנה.",
+   "tip": "בשנה שעברה 12:00-15:00. מביאים מגבת ובגדים יבשים. תאריך לפי המסורת השנתית.",
+   "cost": "חינם",
+   "url": "https://www.florabama.com/polar-bear-dip",
+   "coords": [
+    30.2783,
+    -87.559
+   ]
+  },
+  {
+   "name_en": "Flora-Bama Lounge Live Music",
+   "name_he": "פלורה-באמה – בר חוף עם הופעות כל יום",
+   "state": "Florida",
+   "city": "Perdido Key",
+   "venue": "Flora-Bama, 17401 Perdido Key Dr",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "weekly": "מוזיקה חיה כל יום מהצהריים עד הסגירה",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young",
+    "local"
+   ],
+   "why": "בר החוף הכי מפורסם בגבול פלורידה-אלבמה: כמה במות, להקות מהצהריים עד הלילה וחול מתחת לרגליים.",
+   "tip": "הכניסה בדרך כלל חופשית בימים רגילים. בדקו באתר את הלו״ז היומי.",
+   "cost": "בדרך כלל כניסה חופשית",
+   "url": "https://florabama.com/live-music",
+   "coords": [
+    30.2783,
+    -87.559
+   ]
+  },
+  {
+   "name_en": "Palafox Market",
+   "name_he": "שוק פלאפוקס – פנסקולה",
+   "state": "Florida",
+   "city": "Pensacola",
+   "venue": "Palafox St (MLK Plaza & Plaza Ferdinand)",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "weekly": "כל שבת, 9:00-14:00, כל השנה",
+   "confirmed": false,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "שוק שבת במרכז פנסקולה עם חקלאים, אוכל ואמנים מקומיים, ברחוב הראשי היפה של העיר.",
+   "tip": "יש טרולי חינם בין שני חלקי השוק. לא מתקיים בסופ״ש של מצעד המרדי גרא.",
+   "cost": "כניסה חופשית",
+   "url": "https://downtownpensacola.com/palafox/palafox-market",
+   "coords": [
+    30.4135,
+    -87.216
+   ]
+  },
+  {
+   "name_en": "Seville Quarter",
+   "name_he": "סביל קוורטר – מתחם ברים בפנסקולה",
+   "state": "Florida",
+   "city": "Pensacola",
+   "venue": "130 E Government St",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "weekly": "מוזיקה חיה כל ערב; פסנתרים רביעי-שבת 20:00",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young"
+   ],
+   "why": "מתחם של 7 ברים בסגנון ניו אורלינס במחסן מהמאה ה-19: פסנתרים דו-קרב, להקות וחצר עם הופעות כל ערב.",
+   "tip": "מופע הפסנתרים ברביעי-שבת מ-20:00. בסופ״ש יש כניסה.",
+   "cost": "חינם בחול, בסופ״ש כ-$5–$10",
+   "url": "https://www.visitpensacola.com/directory/seville-quarter-live-music-nightlife-festivals-events/",
+   "coords": [
+    30.4105,
+    -87.2125
+   ]
+  },
+  {
+   "name_en": "Pensacola Grand Mardi Gras Parade",
+   "name_he": "מצעד המרדי גרא הגדול של פנסקולה",
+   "state": "Florida",
+   "city": "Pensacola",
+   "venue": "Downtown Pensacola",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "family",
+    "local"
+   ],
+   "why": "מצעד המרדי גרא הגדול בפלורידה עם קרונות וחרוזים. ערב לפני יוצא מצעד לילה מואר (5/2).",
+   "tip": "לפי טופס הרשמה למצעד – יציאה ב-14:00. המסלול עוד לא סופי.",
+   "cost": "חינם",
+   "url": "https://www.visitpensacola.com/mardigras",
+   "coords": [
+    30.4115,
+    -87.2155
+   ]
+  },
+  {
+   "name_en": "Countdown at Cascades (New Year's Eve)",
+   "name_he": "ספירה לאחור בקסקיידס – סילבסטר בטלהאסי",
+   "state": "Florida",
+   "city": "Tallahassee",
+   "venue": "Cascades Park, Adderley Amphitheater",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "music",
+    "night",
+    "young"
+   ],
+   "why": "מסיבת סילבסטר חינם בפארק במרכז עיר הבירה: הופעות, משאיות אוכל ושני מופעי זיקוקים.",
+   "tip": "התקיים בשנה שעברה; גרסת 2026 עוד לא אושרה – בדקו אצל Leon County.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.wtxl.com/downtown-tallahassee/thousands-celebrate-new-years-eve-at-tallahassees-cascades-park-with-fireworks-and-live-music",
+   "coords": [
+    30.433,
+    -84.2775
+   ]
+  },
+  {
+   "name_en": "MoonPie Over Mobile",
+   "name_he": "הורדת המון-פאי – סילבסטר במובייל",
+   "state": "Alabama",
+   "city": "Mobile",
+   "venue": "Downtown Mobile (Bienville Square area)",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "music",
+    "night",
+    "family"
+   ],
+   "why": "עוגיית מון-פאי מוארת ענקית יורדת מגורד שחקים בחצות, עם קונצרט, מצעד סקנד-ליין וזיקוקים. השנה בטעם בננה!",
+   "tip": "יש גם הורדה לילדים בצהריים. לפי החדשות המקומיות האירוע מתקיים 31/12; הלו״ז המלא עוד לא פורסם.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.fox10tv.com/2026/11/19/ready-slice-mobiles-giant-new-years-moonpie-flavor-will-be-banana/",
+   "coords": [
+    30.691,
+    -88.041
+   ]
+  },
+  {
+   "name_en": "68 Ventures Bowl",
+   "name_he": "68 ונצ׳רס בול – פוטבול מכללות",
+   "state": "Alabama",
+   "city": "Mobile",
+   "venue": "Hancock Whitney Stadium",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "young"
+   ],
+   "why": "משחק בול של פוטבול מכללות (מרשל נגד סנטרל מישיגן) יום אחרי חג המולד. כרטיסים זולים ואווירה כיפית.",
+   "tip": "קיקאוף 16:30 שעון מקומי. אפשר לקנות כרטיס ביום המשחק.",
+   "cost": "כרטיסים מ-$15 בערך",
+   "url": "https://68venturesbowl.com/2026/06/kickoff-time-announced-for-28th-annual-68-ventures-bowl/",
+   "coords": [
+    30.6925,
+    -88.183
+   ]
+  },
+  {
+   "name_en": "Panini Senior Bowl",
+   "name_he": "סניור בול – משחק הכוכבים של המכללות",
+   "state": "Alabama",
+   "city": "Mobile",
+   "venue": "Hancock Whitney Stadium",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "young",
+    "free"
+   ],
+   "why": "המשחק שבו הכוכבים העתידיים של ה-NFL מתחרים מול כל הסקאוטים. פסטיבל אוהדים חינם לפני המשחק.",
+   "tip": "קיקאוף 13:30, פאן פסט חינם 10:30-13:00. אימוני השבוע לפני פתוחים לפעמים לקהל.",
+   "cost": "פאן פסט חינם; כרטיס מ-$50 בערך",
+   "url": "https://www.seniorbowl.com/gamecentral/",
+   "coords": [
+    30.6925,
+    -88.183
+   ]
+  },
+  {
+   "name_en": "Mobile Mardi Gras Parades",
+   "name_he": "מצעדי המרדי גרא של מובייל – המקור",
+   "state": "Alabama",
+   "city": "Mobile",
+   "venue": "Downtown Mobile parade routes",
+   "start": "2027-01-29",
+   "end": "2027-02-09",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "local",
+    "night",
+    "music"
+   ],
+   "why": "מובייל חוגגת מרדי גרא מ-1703 – לפני ניו אורלינס! מצעדי לילה עם קרונות, להקות ומון-פאיז שעפים לקהל.",
+   "tip": "לוח 2027 עוד לא פורסם; לפי השנים הקודמות המצעדים מתחילים בסוף ינואר ונגמרים ב-9/2.",
+   "cost": "חינם",
+   "url": "https://www.mobile.org/events/mardi-gras/",
+   "coords": [
+    30.6903,
+    -88.0436
+   ]
+  },
+  {
+   "name_en": "LuLu's Gulf Shores",
+   "name_he": "לולו׳ז – מסעדה עם מוזיקה על המים",
+   "state": "Alabama",
+   "city": "Gulf Shores",
+   "venue": "LuLu's at Homeport Marina",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "weekly": "פתוח כל יום; הופעות חיות לפי לוח",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "music",
+    "food",
+    "family"
+   ],
+   "why": "מסעדת חוף של אחות של ג׳ימי באפט, על תעלת המים, עם הופעות חיות, חול וארוחות דרומיות.",
+   "tip": "בדקו בלוח האירועים באתר מי מנגן. פתוח 11:00-21:00.",
+   "cost": "כניסה חופשית, אוכל $15–$25",
+   "url": "https://lulusfunfoodmusic.com/venue/lulus-gulf-shores",
+   "coords": [
+    30.2826,
+    -87.6866
+   ]
+  },
+  {
+   "name_en": "Ocean Springs Fresh Market",
+   "name_he": "שוק האיכרים של אושן ספרינגס",
+   "state": "Mississippi",
+   "city": "Ocean Springs",
+   "venue": "L&N Train Depot, 1000 Washington Ave",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "weekly": "כל שבת, 9:00-13:00 (לפעמים עד 12:00)",
+   "confirmed": false,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "שוק שבת בעיירת אמנים קטנה ויפה, ליד תחנת הרכבת הישנה. חקלאים, דגים ואוכל מקומי.",
+   "tip": "שלבו עם טיול ברחוב וושינגטון – גלריות ובתי קפה.",
+   "cost": "כניסה חופשית",
+   "url": "https://local.aarp.org/place/ocean-springs-fresh-market-ocean-springs-ms.html",
+   "coords": [
+    30.4148,
+    -88.8279
+   ]
+  },
+  {
+   "name_en": "Ocean Springs Elks & Krewe Unique Parades",
+   "name_he": "מצעדי האלקס וקרו יוניק – אושן ספרינגס",
+   "state": "Mississippi",
+   "city": "Ocean Springs",
+   "venue": "Downtown Ocean Springs",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "family",
+    "local",
+    "music"
+   ],
+   "why": "פתיחת עונת המרדי גרא של העיירה: שני מצעדים ברצף עם קרונות ולהקות מרשינג.",
+   "tip": "לפי לוח הקרנבל של חוף מיסיסיפי 2027 – אמתו שעה באתר Coastal Mississippi.",
+   "cost": "חינם",
+   "url": "https://www.breakingtravelnews.com/news/article/coastal-mississippi-rolls-out-its-2027-mardi-gras-season-with-parades-krewe/",
+   "coords": [
+    30.4115,
+    -88.8275
+   ]
+  },
+  {
+   "name_en": "Shoe-Be-Boozie Shoebox Float Parade",
+   "name_he": "שו-בי-בוזי – מצעד קרונות מקופסאות נעליים",
+   "state": "Mississippi",
+   "city": "Gulfport",
+   "venue": "Chandeleur Brewing Co., downtown Gulfport",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "young",
+    "local",
+    "bar"
+   ],
+   "why": "מצעד מוזר ומצחיק של קרונות זעירים מקופסאות נעליים, במבשלת בירה מקומית. למבוגרים בלבד.",
+   "tip": "21+ בלבד. בירה מקומית טובה במקום.",
+   "cost": "חינם",
+   "url": "https://www.thehypemagazine.com/2026/12/03/coastal-mississippi-mardi-gras-2027-parades/",
+   "coords": [
+    30.3684,
+    -89.093
+   ]
+  },
+  {
+   "name_en": "Krewe of Neptune Night Parade",
+   "name_he": "מצעד הלילה של קרו נפטון – בילוקסי",
+   "state": "Mississippi",
+   "city": "Biloxi",
+   "venue": "Downtown Biloxi",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "night",
+    "music"
+   ],
+   "why": "מצעד הלילה הגדול בחוף מיסיסיפי – כ-2.5 ק״מ של קרונות מוארים ברחובות בילוקסי.",
+   "tip": "המידע ממקור משני אחד – אמתו מול לוח הקרנבל הרשמי.",
+   "cost": "חינם",
+   "url": "https://www.nomadlawyer.org/mississippi-gulf-coast-14-mardi-gras-events-2027-guide",
+   "coords": [
+    30.3955,
+    -88.885
+   ]
+  },
+  {
+   "name_en": "Gulf Coast Carnival Association Mardi Gras Day Parade",
+   "name_he": "מצעד יום מרדי גרא של בילוקסי",
+   "state": "Mississippi",
+   "city": "Biloxi",
+   "venue": "Downtown Biloxi",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "confirmed": false,
+   "type": "parade",
+   "tags": [
+    "free",
+    "family",
+    "local"
+   ],
+   "why": "מהמצעדים הוותיקים והגדולים בחוף מיסיסיפי (מאז 1908), ביום מרדי גרא עצמו.",
+   "tip": "בשבוע הזה גם ניו אורלינס בשיא – תחליטו איפה אתם רוצים להיות.",
+   "cost": "חינם",
+   "url": "https://www.breakingtravelnews.com/news/article/coastal-mississippi-rolls-out-its-2027-mardi-gras-season-with-parades-krewe/",
+   "coords": [
+    30.3955,
+    -88.885
+   ]
+  },
+  {
+   "name_en": "River of Lights",
+   "name_he": "נהר האורות – ABQ BioPark",
+   "state": "New Mexico",
+   "city": "Albuquerque",
+   "venue": "ABQ BioPark Botanic Garden",
+   "start": "2026-11-28",
+   "end": "2027-01-03",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "night",
+    "family"
+   ],
+   "why": "מופע האורות הגדול בניו מקסיקו: מיליוני נורות ופסלי אור ענקיים של חיות בגן הבוטני.",
+   "tip": "כרטיסים לפי שעה – קנו רק באתר הרשמי. סגור ב-24-25/12. בערבי Value זול יותר.",
+   "cost": "כ-$21 (כ-$15 בערבי Value)",
+   "url": "https://www.cabq.gov/artsculture/biopark/events/river-of-lights",
+   "coords": [
+    35.096,
+    -106.6806
+   ]
+  },
+  {
+   "name_en": "Isleta New Mexico Bowl",
+   "name_he": "ניו מקסיקו בול – פוטבול בערב חג המולד",
+   "state": "New Mexico",
+   "city": "Albuquerque",
+   "venue": "University Stadium (UNM)",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "confirmed": true,
+   "type": "sports",
+   "tags": [
+    "young"
+   ],
+   "why": "משחק בול (וויומינג נגד טוליין) באצטדיון של אוניברסיטת ניו מקסיקו, בצהרי ערב חג המולד.",
+   "tip": "קיקאוף 12:30 שעון מקומי. אחרי המשחק אפשר להמשיך לסיור הלומינריות בעיר העתיקה.",
+   "cost": "כרטיסים מ-$20 בערך",
+   "url": "https://espnpressroom.com/press-release/espn-events-sets-2026-27-college-football-bowl-slate/",
+   "coords": [
+    35.0663,
+    -106.6291
+   ]
+  },
+  {
+   "name_en": "ABQ RIDE Luminaria Tour & Old Town Luminarias",
+   "name_he": "סיור הלומינריות – ערב חג המולד באלבקרקי",
+   "state": "New Mexico",
+   "city": "Albuquerque",
+   "venue": "Albuquerque Convention Center / Old Town",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "night",
+    "local",
+    "family"
+   ],
+   "why": "בערב חג המולד שכונות שלמות מוארות באלפי שקיות נייר עם נרות. נסיעה באוטובוס העירוני דרך העיר העתיקה.",
+   "tip": "הכרטיסים נמכרים ביום שישי השחור ואוזלים מהר. אפשר גם לטייל ברגל בעיר העתיקה חינם.",
+   "cost": "סיור בתשלום קטן; הליכה חינם",
+   "url": "https://www.cabq.gov/transit/routes-and-schedules/annual-events/about-luminaria-tour",
+   "coords": [
+    35.0832,
+    -106.6514
+   ]
+  },
+  {
+   "name_en": "Canyon Road Farolito Walk",
+   "name_he": "טיול הפרוליטוס בקניון רואד – ערב חג המולד",
+   "state": "New Mexico",
+   "city": "Santa Fe",
+   "venue": "Canyon Road",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "night",
+    "local"
+   ],
+   "why": "רחוב הגלריות של סנטה פה מואר באלפי פנסי נייר ומדורות קטנות. אנשים שרים, שותים שוקו ומטיילים ברגל.",
+   "tip": "מתחיל בשקיעה (כ-17:00). הרחובות סגורים לרכב – חנו רחוק ובואו ברגל. מתלבשים חם מאוד.",
+   "cost": "חינם",
+   "url": "https://santafe.com/santa-fe-farolito-walk-on-canyon-road/",
+   "coords": [
+    35.6814,
+    -105.9282
+   ]
+  },
+  {
+   "name_en": "Pueblo Christmas & Kings Day Dances",
+   "name_he": "ריקודי הפואבלו – חג המולד ויום המלכים",
+   "state": "New Mexico",
+   "city": "Albuquerque / Santa Fe area",
+   "venue": "Various Pueblos (info: Indian Pueblo Cultural Center)",
+   "start": "2026-12-24",
+   "end": "2027-01-06",
+   "confirmed": false,
+   "type": "festival",
+   "tags": [
+    "local",
+    "free",
+    "music"
+   ],
+   "why": "בחג המולד וב-6/1 רוב הפואבלוס פותחים לקהל ריקודים מסורתיים – ריקודי באפלו, צבי ומטצ׳ינס. הצצה נדירה לתרבות הילידית.",
+   "tip": "אסור לצלם ברוב המקומות – כבדו את הכללים. בדקו במרכז התרבות של הפואבלו באלבקרקי איפה ומתי.",
+   "cost": "חינם",
+   "url": "https://www.newmexico.org/events/winter-events/pueblo-christmas-celebrations/",
+   "coords": [
+    35.1104,
+    -106.6575
+   ]
+  },
+  {
+   "name_en": "Lobos vs. Grand Canyon (Men's Basketball)",
+   "name_he": "הלובוס נגד גרנד קניון – כדורסל מכללות ב׳הבור׳",
+   "state": "New Mexico",
+   "city": "Albuquerque",
+   "venue": "The Pit (Dreamstyle Arena)",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "confirmed": false,
+   "type": "sports",
+   "tags": [
+    "young",
+    "night"
+   ],
+   "why": "כדורסל מכללות באולם 'הבור' המפורסם – רועש מאוד וקהל מטורף. אחת האווירות הכי טובות בכדורסל המכללות.",
+   "tip": "התאריך מתוך הודעת הלוח של הקבוצה (KOB); שעה עוד לא נקבעה.",
+   "cost": "כרטיסים מ-$20 בערך",
+   "url": "https://www.kob.com/news/top-news/new-mexico-lobo-mens-basketball-releases-schedule-for-highly-anticipated-2026-27-season/",
+   "coords": [
+    35.068,
+    -106.6305
+   ]
+  },
+  {
+   "name_en": "Launchpad",
+   "name_he": "לאנצ׳פד – בר הופעות במרכז אלבקרקי",
+   "state": "New Mexico",
+   "city": "Albuquerque",
+   "venue": "618 Central Ave SW",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "weekly": "הופעות ברוב ערבי השבוע",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young"
+   ],
+   "why": "בר דייב בשתי קומות על כביש 66 (סנטרל) מאז 1997 – להקות מקומיות ולהקות בסיבוב הופעות.",
+   "tip": "בדקו את הלו״ז ב-Bandsintown. המרכז קצת מפוקפק בלילה – לכו בקבוצה.",
+   "cost": "כניסה כ-$10–$20",
+   "url": "https://feverup.com/en/albuquerque/venue/launchpad",
+   "coords": [
+    35.0838,
+    -106.6527
+   ]
+  },
+  {
+   "name_en": "Los Ranchos Growers' Market (Winter)",
+   "name_he": "שוק המגדלים של לוס ראנצ׳וס – חורף",
+   "state": "New Mexico",
+   "city": "Los Ranchos de Albuquerque",
+   "venue": "Village of Los Ranchos City Hall, 6718 Rio Grande Blvd NW",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "weekly": "בחורף: השבת השנייה בחודש, 10:00-12:00",
+   "confirmed": false,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "שוק חקלאים קטן ומקומי באזור החוות של עמק הריו גרנדה – צ׳ילי קלוי, ריבות ואמנים.",
+   "tip": "בחורף רק בשבת השנייה בחודש! ב-2027: 9/1 ו-13/2.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.losranchosnm.gov/growers-arts-market",
+   "coords": [
+    35.165,
+    -106.644
+   ]
+  },
+  {
+   "name_en": "Santa Fe Farmers' Market",
+   "name_he": "שוק האיכרים של סנטה פה",
+   "state": "New Mexico",
+   "city": "Santa Fe",
+   "venue": "Railyard Market Pavilion, 1607 Paseo de Peralta",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "כל שבת כל השנה, בחורף בערך 8:00-13:00",
+   "confirmed": false,
+   "type": "market",
+   "tags": [
+    "farm",
+    "local",
+    "food",
+    "free"
+   ],
+   "why": "מהשווקים הוותיקים בארה״ב, ברובע הרכבת. בחורף: צ׳ילי, תפוחים, גבינות עיזים, לחם וקפה.",
+   "tip": "בחורף מתחיל ב-8:00. בשבת יש גם שוק אמנים ליד, ושוק פשפשים.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.santafe.org/blog/post/the-santa-fe-farmers-market-lives-and-grows-at-the-railyard/",
+   "coords": [
+    35.6837,
+    -105.948
+   ]
+  },
+  {
+   "name_en": "El Farol Live Music & Flamenco",
+   "name_he": "אל פרול – מוזיקה חיה ופלמנקו",
+   "state": "New Mexico",
+   "city": "Santa Fe",
+   "venue": "808 Canyon Road",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "weekly": "מוזיקה חיה כמעט כל ערב; פלמנקו בשישי-שבת",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "food"
+   ],
+   "why": "מהברים הוותיקים בעיר (מ-1835), עם מוזיקה חיה כמעט כל ערב וטאפאס. בשישי ושבת מופע פלמנקו.",
+   "tip": "למופע הפלמנקו חייבים להזמין מקום מראש.",
+   "cost": "כניסה חופשית לבר; מופע פלמנקו בתשלום",
+   "url": "https://www.frommers.com/destinations/santa-fe/nightlife/el-farol",
+   "coords": [
+    35.6807,
+    -105.9266
+   ]
+  },
+  {
+   "name_en": "Meow Wolf Adulti-Verse Night",
+   "name_he": "מיאו וולף – ערב למבוגרים בלבד",
+   "state": "New Mexico",
+   "city": "Santa Fe",
+   "venue": "House of Eternal Return, 1352 Rufina Cir",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "weekly": "חמישי ראשון ושלישי בכל חודש בערב",
+   "confirmed": false,
+   "type": "art",
+   "tags": [
+    "young",
+    "night",
+    "music"
+   ],
+   "why": "המיצב האינטראקטיבי המטורף של סנטה פה: בית עם דלתות סודיות לעולמות אחרים. בערבי 'אדולטי-ורס' בלי ילדים ועם אורות מעומעמים.",
+   "tip": "בחמישי הראשון והשלישי של החודש (7/1 ו-21/1). קנו כרטיס אונליין מראש.",
+   "cost": "כרטיס כ-$40–$50",
+   "url": "https://meowwolf.com/adulti-verse/santa-fe",
+   "coords": [
+    35.6542,
+    -105.9963
+   ]
+  },
+  {
+   "name_en": "Very Merry Tucumcari",
+   "name_he": "חג מולד שמח בטוקומקרי",
+   "state": "New Mexico",
+   "city": "Tucumcari",
+   "venue": "Tucumcari Railroad Depot & Route 66",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "local",
+    "family",
+    "free"
+   ],
+   "why": "עיירת כביש 66 עם שלטי ניאון ישנים חוגגת כל דצמבר – הדלקת תחנת הרכבת ומצעד אורות.",
+   "tip": "המועדים המדויקים לא פורסמו. גם בלי אירוע – הניאונים של כביש 66 בלילה שווים עצירה.",
+   "cost": "חינם",
+   "url": "https://visittucumcarinm.com/wp-content/uploads/2026/05/Tucumcari-Visitors-Guide-Centennial.pdf",
+   "coords": [
+    35.17,
+    -103.725
+   ]
+  },
+  {
+   "name_en": "The Polar Express (Grand Canyon Railway)",
+   "name_he": "רכבת הפולאר אקספרס",
+   "state": "Arizona",
+   "city": "Williams",
+   "venue": "Williams Depot, Grand Canyon Railway",
+   "start": "2026-11-06",
+   "end": "2027-01-03",
+   "confirmed": true,
+   "type": "show",
+   "tags": [
+    "family",
+    "night"
+   ],
+   "why": "נסיעה ברכבת לילית ל'קוטב הצפוני' עם שוקו, עוגיות וסנטה, לפי הסרט. קיטשי אבל מתוק.",
+   "tip": "יוצאת ב-17:30 וב-19:30, כשעה וחצי. מתאים יותר למשפחות – לבדוק אם שווה לכם. מזמינים מראש.",
+   "cost": "כרטיס מ-$50 בערך",
+   "url": "https://www.thetrain.com/events/polar-express/",
+   "coords": [
+    35.2513,
+    -112.1897
+   ]
+  },
+  {
+   "name_en": "Flagstaff Great Pinecone Drop",
+   "name_he": "הורדת האצטרובל הענק – סילבסטר בפלגסטף",
+   "state": "Arizona",
+   "city": "Flagstaff",
+   "venue": "Weatherford Hotel, 23 N Leroux St",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": true,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "night",
+    "young",
+    "music"
+   ],
+   "why": "אצטרובל מואר ענק יורד מגג מלון היסטורי פעמיים: ב-22:00 (חצות בניו יורק) ובחצות. אלפי אנשים ברחוב בשלג.",
+   "tip": "יש גם הורדה בצהריים למשפחות. מתלבשים חם מאוד – יכול להיות מתחת לאפס.",
+   "cost": "חינם ברחוב",
+   "url": "https://www.flagstaffarizona.org/great-pinecone-drop/",
+   "coords": [
+    35.1985,
+    -111.6476
+   ]
+  },
+  {
+   "name_en": "Wednesday Night Blues at Charly's Pub",
+   "name_he": "ערב בלוז ברביעי – צ׳רליז פאב",
+   "state": "Arizona",
+   "city": "Flagstaff",
+   "venue": "Charly's Pub & Grill, Weatherford Hotel",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "weekly": "בלוז כל רביעי בערב; אירי כל חמישי 19:00-21:30",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "local",
+    "free"
+   ],
+   "why": "פאב במלון היסטורי מ-1900 במרכז פלגסטף עם ערב בלוז קבוע ברביעי וערב אירי בחמישי.",
+   "tip": "בסופ״ש יש עוד הופעות בבר Gopher Hole באותו מלון.",
+   "cost": "בדרך כלל כניסה חופשית",
+   "url": "https://downtownflagstaff.org/do/wednesday-night-blues-at-charlys-pub-and-grill",
+   "coords": [
+    35.1985,
+    -111.6476
+   ]
+  },
+  {
+   "name_en": "Lowell Observatory Evening Stargazing",
+   "name_he": "תצפית כוכבים במצפה לואל",
+   "state": "Arizona",
+   "city": "Flagstaff",
+   "venue": "Lowell Observatory, 1400 W Mars Hill Rd",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "weekly": "רביעי-ראשון, עד 22:00 (בחורף)",
+   "confirmed": false,
+   "type": "other",
+   "tags": [
+    "night",
+    "young"
+   ],
+   "why": "המצפה שבו גילו את פלוטו. בערב מסתכלים בטלסקופים על כוכבי לכת וגלקסיות בעיר השמיים החשוכים הראשונה בעולם.",
+   "tip": "בחורף סגור בשני ושלישי. בשמיים מעוננים אין תצפית – בדקו תחזית. מתלבשים חם.",
+   "cost": "כרטיס כ-$29",
+   "url": "https://lowell.edu/visit/plan-your-visit/winter-trips-to-lowell-observatory/",
+   "coords": [
+    35.2028,
+    -111.6646
+   ]
+  },
+  {
+   "name_en": "Railyard Artisan Market",
+   "name_he": "שוק האמנים של הריילארד – סנטה פה",
+   "state": "New Mexico",
+   "city": "Santa Fe",
+   "venue": "Railyard Market Pavilion, 1607 Paseo de Peralta",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "weekly": "כל יום ראשון, 10:00-15:00, כל השנה",
+   "confirmed": false,
+   "type": "art",
+   "tags": [
+    "local",
+    "free"
+   ],
+   "why": "יותר מ-60 אמנים ויוצרים מקומיים מוכרים תכשיטים, קרמיקה והדפסים בביתן מקורה ברובע הרכבת.",
+   "tip": "השוק בתוך מבנה – מתאים גם ליום קר. שלבו עם קפה ברובע הריילארד.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.santafe.org/listing/railyard-artisan-market/582/amp/",
+   "coords": [
+    35.6837,
+    -105.948
+   ]
+  },
+  {
+   "name_en": "Taos Pueblo Christmas Eve Procession & Christmas Day Dance",
+   "name_he": "תהלוכת ערב חג המולד וריקוד חג המולד בטאוס פואבלו",
+   "state": "New Mexico",
+   "city": "Taos",
+   "venue": "Taos Pueblo",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "confirmed": false,
+   "type": "festival",
+   "tags": [
+    "local",
+    "music"
+   ],
+   "why": "בערב חג המולד תהלוכה עם פסל מריה בין עשרות מדורות ענק בכפר האדובי בן 1,000 השנים. למחרת ריקוד הצבי או המטצ׳ינס.",
+   "tip": "התהלוכה בערך ב-17:00 והחניה מוגבלת – בואו מוקדם. אסור לצלם בטקסים. בדקו ב-taospueblo.com, התאריכים לפי המסורת.",
+   "cost": "חינם / תרומה (ייתכן תשלום חניה)",
+   "url": "https://www.newmexico.org/events/winter-events/pueblo-christmas-celebrations/",
+   "coords": [
+    36.4386,
+    -105.5451
+   ]
+  },
+  {
+   "name_en": "Adobe Bar at the Historic Taos Inn",
+   "name_he": "האדובי בר במלון טאוס אין",
+   "state": "New Mexico",
+   "city": "Taos",
+   "venue": "Historic Taos Inn, 125 Paseo del Pueblo Norte",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "weekly": "מוזיקה חיה כל ערב מ-18:00 בערך, בלי כניסה",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "free",
+    "night",
+    "local"
+   ],
+   "why": "'הסלון של טאוס': בר בלובי של מלון אדובי היסטורי, עם מוזיקה חיה כל ערב ליד האח ומרגריטות מפורסמות.",
+   "tip": "אין דמי כניסה. בואו מוקדם בערב כדי לתפוס שולחן ליד הבמה.",
+   "cost": "כניסה חופשית",
+   "url": "https://www.taosinn.com/adobe-bar",
+   "coords": [
+    36.4089,
+    -105.5728
+   ]
+  },
+  {
+   "name_en": "Trinidad Lounge",
+   "name_he": "טרינידד לאונג׳ – בר פאנק והופעות",
+   "state": "Colorado",
+   "city": "Trinidad",
+   "venue": "421 N Commercial St",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "weekly": "הופעות וערבי נושא בעיקר בסופ״ש",
+   "confirmed": false,
+   "type": "bar",
+   "tags": [
+    "bar",
+    "music",
+    "night",
+    "young",
+    "local"
+   ],
+   "why": "בר הופעות של הבעלים של ה-hi-dive בדנבר, בעיירת כורים ישנה: פאנק, להקות בסיבוב, ערבי דראג, קריוקי וקומדיה.",
+   "tip": "בדקו ב-Songkick מי מנגן. העיירה טובה לעצירת לילה ראשונה בקולורדו.",
+   "cost": "חינם עד כ-$15",
+   "url": "https://coloradosun.com/?p=493838",
+   "coords": [
+    37.1712,
+    -104.5082
+   ]
+  },
+  {
+   "name_en": "Slopper at Gray's Coors Tavern",
+   "name_he": "סלופר בגרייז קורס טברן – המנה של פואבלו",
+   "state": "Colorado",
+   "city": "Pueblo",
+   "venue": "Gray's Coors Tavern, 515 W 4th St",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "weekly": "פתוח כל יום, צהריים וערב",
+   "confirmed": false,
+   "type": "food",
+   "tags": [
+    "food",
+    "local",
+    "bar"
+   ],
+   "why": "המנה המקומית של פואבלו: צ׳יזבורגר פתוח טובע ברוטב צ׳ילי ירוק או אדום עם בצל וצ׳יפס. הבר הזה נבחר לסלופר הטוב בעיר ב-2026.",
+   "tip": "בקשו 'חצי-חצי' (ירוק ואדום). מנה זולה ומשביעה – מושלם לתקציב.",
+   "cost": "מנה כ-$10–$15",
+   "url": "https://www.cpr.org/2026/04/17/2026-top-slopper-grays-coors-tavern/",
+   "coords": [
+    38.2717,
+    -104.6148
+   ]
+  },
+  {
+   "name_en": "AdAmAn Club New Year's Eve Fireworks on Pikes Peak",
+   "name_he": "זיקוקי סילבסטר מפסגת פייקס פיק",
+   "state": "Colorado",
+   "city": "Colorado Springs",
+   "venue": "Pikes Peak summit (visible across Colorado Springs)",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "confirmed": false,
+   "type": "holiday",
+   "tags": [
+    "free",
+    "night",
+    "local"
+   ],
+   "why": "מאז 1922 מועדון מטפסים עולה ברגל לפסגה בגובה 4,300 מ׳ ויורה זיקוקים בחצות – רואים אותם מכל העיר.",
+   "tip": "חינם מכל נקודה עם נוף להר (למשל Garden of the Gods). שעות 2026 עוד לא פורסמו – בשנה שעברה גם ב-21:00 וגם בחצות.",
+   "cost": "חינם",
+   "url": "https://www.visitcos.com/events/holidays/new-years-eve/",
+   "coords": [
+    38.8409,
+    -105.0442
+   ]
+  },
+  {
+   "name_en": "Great Fruitcake Toss",
+   "name_he": "תחרות זריקת עוגות הפירות",
+   "state": "Colorado",
+   "city": "Manitou Springs",
+   "venue": "Manitou Springs Memorial Park, 502 Manitou Ave",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "confirmed": true,
+   "type": "festival",
+   "tags": [
+    "local",
+    "family",
+    "young"
+   ],
+   "why": "תחרות הזויה: זורקים עוגות פירות של חג המולד הכי רחוק שאפשר – ביד, בקטפולטה ובתותח. עיירת היפים מקסימה למרגלות פייקס פיק.",
+   "tip": "12:00-15:00. אפשר לשכור עוגה במקום. השתתפות בדולר בלבד.",
+   "cost": "$1 לכרטיס תחרות",
+   "url": "https://www.visitcos.com/events/annual/fruitcake-toss/",
+   "coords": [
+    38.858,
+    -104.9118
+   ]
+  },
+  {
+   "name_en": "Colorado College Tigers vs. St. Cloud State (Hockey)",
+   "name_he": "הוקי מכללות: קולורדו קולג׳ נגד סנט קלאוד",
+   "state": "Colorado",
+   "city": "Colorado Springs",
+   "venue": "Ed Robson Arena",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "confirmed": false,
+   "type": "sports",
+   "tags": [
+    "young",
+    "night"
+   ],
+   "why": "הוקי מכללות באולם קטן ורועש בקמפוס – כל המשחקים נמכרים. אווירה של סטודנטים ומחיר סביר.",
+   "tip": "התאריך לפי הודעת הלוח של הקבוצה ואתרי כרטיסים. קנו מראש – תמיד סולד-אאוט.",
+   "cost": "כרטיסים מ-$25 בערך",
+   "url": "https://cctigers.com/news/2026/5/20/mens-ice-hockey-cc-releases-2026-27-schedule.aspx",
+   "coords": [
+    38.8455,
+    -104.8234
+   ]
+  },
+  {
+   "name_en": "The Black Sheep",
+   "name_he": "הבלאק שיפ – מועדון הופעות",
+   "state": "Colorado",
+   "city": "Colorado Springs",
+   "venue": "2106 E Platte Ave",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "weekly": "הופעות כמעט כל ערב",
+   "confirmed": false,
+   "type": "concert",
+   "tags": [
+    "music",
+    "night",
+    "young"
+   ],
+   "why": "מועדון ההופעות האהוב על הצעירים בקולורדו ספרינגס – להקות מקומיות ובסיבוב הופעות, פאנק, אינדי ומטאל.",
+   "tip": "בדקו את הלו״ז באתר; כרטיסים זולים יותר מראש.",
+   "cost": "כרטיס כ-$15–$30",
+   "url": "https://local.aarp.org/place/the-black-sheep-colorado-springs-co.html",
+   "coords": [
+    38.8394,
+    -104.7974
+   ]
+  },
+  {
+   "name_en": "Loonees Comedy Corner",
+   "name_he": "לוניז – מועדון סטנדאפ",
+   "state": "Colorado",
+   "city": "Colorado Springs",
+   "venue": "1305 N Academy Blvd",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "weekly": "הופעות בכל סוף שבוע",
+   "confirmed": false,
+   "type": "comedy",
+   "tags": [
+    "night",
+    "young"
+   ],
+   "why": "מועדון סטנדאפ ותיק עם קומיקאים מכל ארה״ב בכל סוף שבוע.",
+   "tip": "21+ עם תעודה מזהה. בדרך כלל יש מינימום שתייה.",
+   "cost": "כרטיס כ-$15–$25",
+   "url": "https://concerts.consequence.net/venues/loonees-comedy-corner-tickets",
+   "coords": [
+    38.853,
+    -104.759
+   ]
+  }
+ ]
+}
