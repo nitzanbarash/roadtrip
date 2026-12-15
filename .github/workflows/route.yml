@@ -1,0 +1,20 @@
+name: route
+# By hand: road route through data/vias.json (+ the coast-road alternative) -> data/route*.json
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  route:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 tools/trip/osrm_route.py data/vias.json data/route.json
+          python3 tools/trip/osrm_route.py data/vias_pch.json data/route_pch.json
+      - name: commit
+        run: |
+          git add data/route.json data/route_pch.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Road route from data/vias.json"
+          git pull --rebase -q && git push

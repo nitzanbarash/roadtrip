@@ -109,192 +109,152 @@
   "lon": -82.4
  },
  {
-  "name": "Valdosta",
-  "lat": 30.85,
-  "lon": -83.32
+  "name": "Lake City",
+  "lat": 30.19,
+  "lon": -82.64
  },
  {
-  "name": "Macon",
-  "lat": 32.84,
-  "lon": -83.68
+  "name": "Tallahassee",
+  "lat": 30.44,
+  "lon": -84.28
  },
  {
-  "name": "Atlanta",
-  "lat": 33.76,
-  "lon": -84.39
+  "name": "Panama City Beach",
+  "lat": 30.18,
+  "lon": -85.8
  },
  {
-  "name": "Chattanooga",
-  "lat": 35.03,
-  "lon": -85.3
+  "name": "Destin",
+  "lat": 30.39,
+  "lon": -86.5
  },
  {
-  "name": "Nashville",
-  "lat": 36.16,
-  "lon": -86.78
+  "name": "Pensacola",
+  "lat": 30.42,
+  "lon": -87.22
  },
  {
-  "name": "Clarksville",
-  "lat": 36.6,
-  "lon": -87.3
+  "name": "Mobile",
+  "lat": 30.69,
+  "lon": -88.04
  },
  {
-  "name": "Paducah",
-  "lat": 37.07,
-  "lon": -88.63
+  "name": "Biloxi",
+  "lat": 30.4,
+  "lon": -88.89
  },
  {
-  "name": "Mount Vernon",
-  "lat": 38.31,
-  "lon": -88.93
- },
- {
-  "name": "St. Louis",
-  "lat": 38.63,
-  "lon": -90.2
- },
- {
-  "name": "Columbia",
-  "lat": 38.95,
-  "lon": -92.33
- },
- {
-  "name": "Kansas City",
-  "lat": 39.1,
-  "lon": -94.58
- },
- {
-  "name": "Topeka",
-  "lat": 39.05,
-  "lon": -95.68
- },
- {
-  "name": "Salina",
-  "lat": 38.84,
-  "lon": -97.61
- },
- {
-  "name": "Hays",
-  "lat": 38.88,
-  "lon": -99.33
- },
- {
-  "name": "Limon",
-  "lat": 39.26,
-  "lon": -103.69
- },
- {
-  "name": "Denver",
-  "lat": 39.74,
-  "lon": -104.99
- },
- {
-  "name": "Loveland Ski Area",
-  "lat": 39.68,
-  "lon": -105.898,
+  "name": "New Orleans",
+  "lat": 29.951,
+  "lon": -90.072,
   "stop": 1,
-  "he": "לאבלנד"
+  "he": "ניו אורלינס"
  },
  {
-  "name": "Frisco",
-  "lat": 39.58,
-  "lon": -106.1
+  "name": "Baton Rouge",
+  "lat": 30.45,
+  "lon": -91.15
  },
  {
-  "name": "Vail",
-  "lat": 39.64,
-  "lon": -106.37
+  "name": "Lafayette",
+  "lat": 30.22,
+  "lon": -92.02
  },
  {
-  "name": "Glenwood Springs",
-  "lat": 39.55,
-  "lon": -107.32
+  "name": "Lake Charles",
+  "lat": 30.23,
+  "lon": -93.22
  },
  {
-  "name": "Grand Junction",
-  "lat": 39.08,
-  "lon": -108.57
+  "name": "Houston",
+  "lat": 29.76,
+  "lon": -95.37
  },
  {
-  "name": "Green River",
-  "lat": 38.99,
+  "name": "Austin",
+  "lat": 30.27,
+  "lon": -97.74
+ },
+ {
+  "name": "Waco",
+  "lat": 31.55,
+  "lon": -97.15
+ },
+ {
+  "name": "Dallas",
+  "lat": 32.78,
+  "lon": -96.8,
+  "stop": 1,
+  "he": "דאלאס"
+ },
+ {
+  "name": "Fort Worth",
+  "lat": 32.75,
+  "lon": -97.33
+ },
+ {
+  "name": "Wichita Falls",
+  "lat": 33.91,
+  "lon": -98.49
+ },
+ {
+  "name": "Amarillo",
+  "lat": 35.22,
+  "lon": -101.83
+ },
+ {
+  "name": "Tucumcari",
+  "lat": 35.17,
+  "lon": -103.72
+ },
+ {
+  "name": "Santa Rosa",
+  "lat": 34.94,
+  "lon": -104.68
+ },
+ {
+  "name": "Albuquerque",
+  "lat": 35.084,
+  "lon": -106.65,
+  "stop": 1,
+  "he": "אלבקרקי"
+ },
+ {
+  "name": "Gallup",
+  "lat": 35.53,
+  "lon": -108.74
+ },
+ {
+  "name": "Holbrook",
+  "lat": 34.9,
   "lon": -110.16
  },
  {
-  "name": "Price",
-  "lat": 39.6,
-  "lon": -110.81
- },
- {
-  "name": "Spanish Fork",
-  "lat": 40.11,
+  "name": "Flagstaff",
+  "lat": 35.2,
   "lon": -111.65
  },
  {
-  "name": "Salt Lake City",
-  "lat": 40.76,
-  "lon": -111.89,
+  "name": "Phoenix",
+  "lat": 33.4484,
+  "lon": -112.074,
   "stop": 1,
-  "he": "סולט לייק סיטי"
+  "he": "פיניקס"
  },
  {
-  "name": "Wendover",
-  "lat": 40.74,
-  "lon": -114.04
+  "name": "Wickenburg",
+  "lat": 33.97,
+  "lon": -112.73
  },
  {
-  "name": "Elko",
-  "lat": 40.83,
-  "lon": -115.76
+  "name": "Kingman",
+  "lat": 35.19,
+  "lon": -114.05
  },
  {
-  "name": "Winnemucca",
-  "lat": 40.97,
-  "lon": -117.74
- },
- {
-  "name": "Reno",
-  "lat": 39.53,
-  "lon": -119.81
- },
- {
-  "name": "Truckee",
-  "lat": 39.33,
-  "lon": -120.18
- },
- {
-  "name": "Sacramento",
-  "lat": 38.58,
-  "lon": -121.49
- },
- {
-  "name": "San Francisco",
-  "lat": 37.7749,
-  "lon": -122.4194,
-  "stop": 1,
-  "he": "סן פרנסיסקו"
- },
- {
-  "name": "Tracy",
-  "lat": 37.74,
-  "lon": -121.43
- },
- {
-  "name": "Kettleman City",
+  "name": "Hoover Dam",
   "lat": 36.01,
-  "lon": -119.96
- },
- {
-  "name": "Los Angeles",
-  "lat": 34.0522,
-  "lon": -118.2437,
-  "stop": 1,
-  "he": "לוס אנג׳לס"
- },
- {
-  "name": "Barstow",
-  "lat": 34.9,
-  "lon": -117.02
+  "lon": -114.76
  },
  {
   "name": "Las Vegas",
@@ -304,25 +264,118 @@
   "he": "לאס וגאס"
  },
  {
-  "name": "Hoover Dam",
-  "lat": 36.01,
-  "lon": -114.76
+  "name": "Barstow",
+  "lat": 34.9,
+  "lon": -117.02
  },
  {
-  "name": "Kingman",
-  "lat": 35.19,
-  "lon": -114.05
- },
- {
-  "name": "Wickenburg",
-  "lat": 33.97,
-  "lon": -112.73
- },
- {
-  "name": "Phoenix",
-  "lat": 33.4484,
-  "lon": -112.074,
+  "name": "Los Angeles",
+  "lat": 34.0522,
+  "lon": -118.2437,
   "stop": 1,
-  "he": "פיניקס"
+  "he": "לוס אנג׳לס"
+ },
+ {
+  "name": "Kettleman City",
+  "lat": 36.01,
+  "lon": -119.96
+ },
+ {
+  "name": "Tracy",
+  "lat": 37.74,
+  "lon": -121.43
+ },
+ {
+  "name": "San Francisco",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "stop": 1,
+  "he": "סן פרנסיסקו"
+ },
+ {
+  "name": "Sacramento",
+  "lat": 38.58,
+  "lon": -121.49
+ },
+ {
+  "name": "Truckee",
+  "lat": 39.33,
+  "lon": -120.18
+ },
+ {
+  "name": "Reno",
+  "lat": 39.53,
+  "lon": -119.81
+ },
+ {
+  "name": "Winnemucca",
+  "lat": 40.97,
+  "lon": -117.74
+ },
+ {
+  "name": "Elko",
+  "lat": 40.83,
+  "lon": -115.76
+ },
+ {
+  "name": "Wendover",
+  "lat": 40.74,
+  "lon": -114.04
+ },
+ {
+  "name": "Salt Lake City",
+  "lat": 40.76,
+  "lon": -111.89,
+  "stop": 1,
+  "he": "סולט לייק סיטי"
+ },
+ {
+  "name": "Spanish Fork",
+  "lat": 40.11,
+  "lon": -111.65
+ },
+ {
+  "name": "Price",
+  "lat": 39.6,
+  "lon": -110.81
+ },
+ {
+  "name": "Green River",
+  "lat": 38.99,
+  "lon": -110.16
+ },
+ {
+  "name": "Grand Junction",
+  "lat": 39.08,
+  "lon": -108.57
+ },
+ {
+  "name": "Glenwood Springs",
+  "lat": 39.55,
+  "lon": -107.32
+ },
+ {
+  "name": "Vail",
+  "lat": 39.64,
+  "lon": -106.37
+ },
+ {
+  "name": "Frisco",
+  "lat": 39.58,
+  "lon": -106.1
+ },
+ {
+  "name": "Loveland Ski Area",
+  "lat": 39.68,
+  "lon": -105.898,
+  "stop": 1,
+  "he": "לאבלנד"
+ },
+ {
+  "name": "Denver",
+  "lat": 39.7392,
+  "lon": -104.9903,
+  "stop": 1,
+  "he": "דנבר"
  }
 ]
