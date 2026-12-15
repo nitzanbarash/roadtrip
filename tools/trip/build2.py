@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# v2: new route (Miami -> Phoenix), precise coordinates, offline Leaflet map, KML export.
+# v2: route through Miami (sections: segments.py), precise coordinates, offline Leaflet map, KML export.
 import json, re, os, sys, glob, math, subprocess
 import numpy as np
 from scipy.spatial import cKDTree
@@ -8,45 +8,8 @@ import build  # reuse detour_hours / slug / KINDS / GROUPS
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = lambda *a: os.path.join(HERE, *a)
 
-# id, he, en, road, color, mile-from, mile-to, flags
-SEGMENTS = [
-    ("nyc",          "ניו יורק: תחילת הטיול",                 "New York City",                 "95", "New York", None, {"isnew": 1}),
-    ("mid_atlantic", "פילדלפיה, בולטימור ו-וושינגטון",         "Philadelphia, Baltimore & Washington DC", "95", "New York", "Richmond", {"isnew": 1}),
-    ("carolinas",    "וירג׳יניה והקרוליינות",                  "Virginia & the Carolinas",      "95", "Richmond", "Savannah", {"isnew": 1}),
-    ("ga_fl_coast",  "סוואנה, ג׳קסונוויל וסנט אוגוסטין",       "Savannah, Jacksonville & St. Augustine", "95", "Savannah", "Daytona Beach", {"isnew": 1}),
-    ("fl_east",      "חוף פלורידה המזרחי: דייטונה → מיאמי",    "Florida's East Coast",          "95", "Daytona Beach", "Miami", {"isnew": 1}),
-    ("miami",         "מיאמי, אוורגליידס והקיז",              "Miami, Everglades & the Keys",  "1",  "Miami", None, {}),
-    ("florida_north", "מרכז וצפון פלורידה: אורלנדו → גיינסוויל",         "Central & North Florida",       "75", "Miami", "Valdosta", {}),
-    ("georgia",       "ג׳ורג׳יה: I-75 עד אטלנטה",              "Georgia on I-75",               "75", "Valdosta", "Chattanooga", {"isnew": 1}),
-    ("tennessee",     "טנסי: צ׳טנוגה → נאשוויל",               "Chattanooga → Nashville",       "24", "Chattanooga", "Clarksville", {"isnew": 1}),
-    ("ky_il",         "קנטקי, אילינוי וסנט לואיס",             "Kentucky, Illinois & St. Louis", "64", "Clarksville", "St. Louis", {"isnew": 1}),
-    ("missouri",      "מיזורי: I-70 עד קנזס סיטי",            "Missouri on I-70",              "70", "St. Louis", "Kansas City", {"isnew": 1}),
-    ("kansas",        "קנזס ומישורי קולורדו",                 "Kansas & the Plains",           "70", "Kansas City", "Denver", {"isnew": 1}),
-    ("colorado",      "דנוור, לאבלנד (סקי) והרוקיז",          "Denver, Loveland & the Rockies", "70", "Denver", "Vail", {}),
-    ("moab",          "מערב קולורדו ומואב",                    "Western Colorado & Moab",       "70", "Vail", "Green River", {}),
-    ("utah_north",    "צפון יוטה → סולט לייק סיטי",           "Northern Utah",                 "6",  "Green River", "Salt Lake City", {"isnew": 1}),
-    ("nevada80",      "נבדה: סולט פלטס → רינו",                "Nevada on I-80",                "80", "Salt Lake City", "Reno", {"isnew": 1}),
-    ("tahoe_sac",     "לייק טאהו וסקרמנטו → סן פרנסיסקו",     "Tahoe & Sacramento",            "80", "Reno", "San Francisco", {"isnew": 1}),
-    ("sf",            "סן פרנסיסקו ואזור המפרץ",               "San Francisco Bay Area",        "101", "San Francisco", None, {}),
-    ("hwy1",          "כביש החוף 1: חלופה נופית ל-I-5",       "Pacific Coast Highway (alt.)",  "1",  "San Francisco", "Los Angeles",
-     {"note": "המסלול של גוגל נוסע ב-I-5 (כ-6 שעות). כביש 1 לאורך החוף יפה בהרבה ומוסיף בערך 3 שעות."}),
-    ("la",            "לוס אנג׳לס וסביבתה",                    "Greater Los Angeles",           "405", "Los Angeles", None, {}),
-    ("la2lv",         "המדבר: לוס אנג׳לס → לאס וגאס",          "Mojave Desert",                 "15", "Los Angeles", "Las Vegas", {}),
-    ("vegas",         "לאס וגאס והסביבה",                      "Las Vegas",                     "15", "Las Vegas", None, {}),
-    ("utah",          "סטייה מווגאס: ציון, בריס ודרום יוטה",   "Detour: Southern Utah",         "9",  None, None,
-     {"note": "לא על המסלול החדש. ציון נמצא בערך 2.5 שעות מלאס וגאס, ובריס בערך 4 שעות.", "recalc": 1}),
-    ("phoenix",       "לאס וגאס → פיניקס (כביש 93)",          "Las Vegas → Phoenix",           "93", "Las Vegas", "Phoenix", {"isnew": 1}),
-    ("arizona",       "סטייה מפיניקס: גרנד קניון, סדונה, פייג׳", "Detour: Northern Arizona",    "89", None, None,
-     {"note": "לא על המסלול החדש. סדונה בערך שעתיים מפיניקס, והגרנד קניון בערך 3.5 שעות.", "recalc": 1}),
-    ("nm_tx_north",   "ניו מקסיקו וצפון טקסס",                 "New Mexico & North Texas",      "25", None, None, {"old": 1}),
-    ("dallas",        "דאלאס, פורט וורת׳ וטקסס",               "Dallas–Fort Worth",             "35", None, None, {"old": 1}),
-    ("louisiana",     "לואיזיאנה וניו אורלינס",                "Louisiana & New Orleans",       "10", None, None, {"old": 1}),
-    ("gulf",          "חוף המפרץ: אלבמה ופנהנדל פלורידה",      "The Gulf Coast",                "10", None, None, {"old": 1}),
-]
-COLORS = ["var(--neon)", "var(--park)", "var(--route)", "var(--mile)"]
-OLD_NOTE = "רחוק מהמסלול החדש. נשאר כאן מהגרסה הקודמת."
+from segments import SEGMENTS, COLORS, OLD_NOTE, RECALC  # the sections, in driving order
 SEG_IDS = [s[0] for s in SEGMENTS]
-RECALC = {"utah", "arizona", "florida_north", "nm_tx_north", "dallas", "louisiana", "gulf"}
 
 KINDS = dict(build.KINDS)
 KINDS["ski"] = ("סקי", "action")
@@ -303,7 +266,7 @@ def write_kml(items, segs, route, pch, path, must_only):
                            "★ " if it["w"] >= 5 else "", x(it["h"]), x(desc), KML_STYLE[KINDS[it["k"]][1]][0], it["n"], it["g"]))
         out.append("</Folder>")
     pts = route["pts"][::4] + [route["pts"][-1]]
-    out.append('<Placemark><name>המסלול: ניו יורק → פיניקס</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>%s</coordinates></LineString></Placemark>'
+    out.append('<Placemark><name>המסלול: ניו יורק → דנבר</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>%s</coordinates></LineString></Placemark>'
                % " ".join("%.4f,%.4f" % (p[1], p[0]) for p in pts))
     out.append("</Document></kml>")
     open(path, "w", encoding="utf-8").write("\n".join(out))
