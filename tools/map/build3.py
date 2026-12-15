@@ -261,7 +261,7 @@ def gpx(route, pch, path):
     wpt = "".join('<wpt lat="%.6f" lon="%.6f"><name>%s</name></wpt>' % (v["lat"], v["lon"], v.get("he") or v["name"])
                   for v in route["vias"] if v.get("stop"))
     open(path, "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="roadtrip" '
-        'xmlns="http://www.topografix.com/GPX/1/1">%s%s%s</gpx>\n' % (wpt, trk("New York - Denver", route["pts"]), trk("Pacific Coast Highway (alt)", pch["pts"])))
+        'xmlns="http://www.topografix.com/GPX/1/1">%s%s%s</gpx>\n' % (wpt, trk("New York - Phoenix", route["pts"]), trk("Pacific Coast Highway (alt)", pch["pts"])))
 
 
 SW = """// the app shell works offline once it was opened; the map parts are stored by the page itself (IndexedDB)
@@ -353,7 +353,7 @@ def main():
                .replace("__EVENTS__", js(events()))
                .replace("__ICONS__", open(P(HERE, "icons.json"), encoding="utf-8").read()))
     # each hosted page carries one half of the offline map as parts next to it; the saved file carries none
-    LABEL = {"east": "מזרח: ניו יורק → מיאמי", "west": "מערב: מיאמי → דנבר"}
+    LABEL = {"east": "מזרח: ניו יורק → מיאמי", "west": "מערב: מיאמי → פיניקס"}
     URLS = {"east": os.environ.get("EAST_URL", ""), "west": os.environ.get("WEST_URL", "")}
     for half in ("east", "west"):
         d = P(OUT, "map_" + half)
@@ -368,7 +368,7 @@ def main():
             hosted["other"] = {"url": URLS[other], "label": LABEL[other]}
         page = html.replace("__MAPPARTS__", js(hosted)).replace("__HOST__", "null").replace("__HEAD_EXTRA__", "")
         if half == "west":  # the artifact takes its name from <title>; the two pages must differ
-            page = page.replace("<title>מסלול ניו יורק → דנבר</title>", "<title>מסלול ניו יורק → דנבר · קובץ מפה מערב</title>", 1)
+            page = page.replace("<title>מסלול ניו יורק → פיניקס</title>", "<title>מסלול ניו יורק → פיניקס · קובץ מפה מערב</title>", 1)
         open(P(OUT, "artifact_%s.html" % half), "w", encoding="utf-8").write(page)
     head = '<!doctype html>\n<html lang="he" dir="rtl">\n<head>\n<meta charset="utf-8">\n'
     open(P(OUT, "roadtrip-map.html"), "w", encoding="utf-8").write(head + html.replace("__MAPPARTS__", "null").replace("__HOST__", "null").replace("__HEAD_EXTRA__", "") + "\n</html>\n")

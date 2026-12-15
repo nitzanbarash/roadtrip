@@ -6,7 +6,7 @@ table in tools/trip/segments.py, then rewrites inside the page:
   - the route line, mile marks and stops (NAV, BASE)
   - every attraction's mile and, where the road changed, its distance from the route
   - the sections: order, mile ranges, "far from the route" notes
-  - the "New York → ..." titles
+  - the "New York → <last stop>" titles
 and gives the service worker a new version so phones pick it up.
 
     python3 tools/trip/reroute_site.py      # from the repo root; needs numpy + shapely
@@ -23,8 +23,6 @@ from segments import SEGMENTS, OLD_NOTE, COLORS, RECALC  # noqa: E402
 
 PAGE = os.path.join(ROOT, "docs", "index.html")
 SWF = os.path.join(ROOT, "docs", "sw.js")
-END_HE = "דנבר"
-OLD_END = "פיניקס"
 
 
 def js(obj):
@@ -170,12 +168,13 @@ def main():
         a, b, obj = B[name]
         page = page[:a] + js(obj) + page[b:]
 
-    # ---- titles
-    for a, b in (("<title>מסלול ניו יורק → %s</title>" % OLD_END, "<title>מסלול ניו יורק → %s</title>" % END_HE),
-                 ("ניו יורק <span>→ %s</span>" % OLD_END, "ניו יורק <span>→ %s</span>" % END_HE),
-                 ("(מיאמי → %s)" % OLD_END, "(מיאמי → %s)" % END_HE),
-                 ("מערב: מיאמי → %s" % OLD_END, "מערב: מיאמי → %s" % END_HE)):
-        page = page.replace(a, b)
+    # ---- titles: "New York → <last stop>"
+    end = route["vias"][-1].get("he") or route["vias"][-1]["name"]
+    for pat, rep in ((r"(<title>מסלול ניו יורק → )[^<·]*?(</title>| ·)", r"\g<1>%s\g<2>"),
+                     (r"(ניו יורק <span>→ )[^<]*(</span>)", r"\g<1>%s\g<2>"),
+                     (r"(\(מיאמי → )[^)<]*(\))", r"\g<1>%s\g<2>"),
+                     (r"(מערב: מיאמי → )[^\"<]*(\")", r"\g<1>%s\g<2>")):
+        page = re.sub(pat, rep % end, page)
 
     v = hashlib.sha1(re.sub(r'"v":"[0-9a-f]{10}"', "", page).encode()).hexdigest()[:10]
     page = re.sub(r'("sw":"sw\.js","v":")[0-9a-f]{10}"', lambda m: m.group(1) + v + '"', page)

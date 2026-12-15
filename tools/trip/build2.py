@@ -266,7 +266,7 @@ def write_kml(items, segs, route, pch, path, must_only):
                            "★ " if it["w"] >= 5 else "", x(it["h"]), x(desc), KML_STYLE[KINDS[it["k"]][1]][0], it["n"], it["g"]))
         out.append("</Folder>")
     pts = route["pts"][::4] + [route["pts"][-1]]
-    out.append('<Placemark><name>המסלול: ניו יורק → דנבר</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>%s</coordinates></LineString></Placemark>'
+    out.append('<Placemark><name>המסלול: ניו יורק → פיניקס</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>%s</coordinates></LineString></Placemark>'
                % " ".join("%.4f,%.4f" % (p[1], p[0]) for p in pts))
     out.append("</Document></kml>")
     open(path, "w", encoding="utf-8").write("\n".join(out))
